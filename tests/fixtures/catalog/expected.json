@@ -1,5 +1,5 @@
 {
-  "marketplace_commit": "1299cf3aa67bd1b0b0e80baf5f10c42df16f4d8a",
+  "marketplace_commit": "bc7e5c5acce476ddcf8f262ab46021ce20ae8068",
   "projects": [
     {
       "accent": "#086b68",
@@ -3547,7 +3547,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3561,13 +3561,13 @@
           "name": "PreToolUse",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "/hooks/PreToolUse/0/hooks/0",
               "path": "plugins/colab-pilot/hooks/hooks.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             },
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3599,7 +3599,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3613,13 +3613,13 @@
           "name": "SessionStart",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "/hooks/SessionStart/0/hooks/0",
               "path": "plugins/colab-pilot/hooks/hooks.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             },
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3651,7 +3651,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3665,13 +3665,13 @@
           "name": "Stop",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "/hooks/Stop/0/hooks/0",
               "path": "plugins/colab-pilot/hooks/hooks.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             },
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3683,7 +3683,7 @@
             "claude",
             "codex"
           ],
-          "description": "Local stdio MCP server providing 11 Colab orchestration tools and an interactive dashboard.",
+          "description": "Local stdio MCP server providing 17 Colab orchestration tools and an interactive dashboard.",
           "details": {
             "endpoint": null,
             "transport": "stdio"
@@ -3691,7 +3691,7 @@
           "examples": [
             {
               "evidence": "documented",
-              "expected_behavior": "Start the local stdio pilot MCP server and expose all 11 Colab orchestration tools.",
+              "expected_behavior": "Start the local stdio pilot MCP server and expose all 17 Colab orchestration tools.",
               "id": "mcp-server-pilot",
               "input_or_trigger": "Open the Colab Pilot dashboard and inspect active sessions.",
               "platform": "claude-code",
@@ -3700,7 +3700,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3714,13 +3714,13 @@
           "name": "pilot",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "plugins/colab-pilot/.mcp.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             },
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3732,10 +3732,10 @@
             "claude",
             "codex"
           ],
-          "description": "Try GPU tiers in priority order (supporting prefer_gpus, high_mem, and configurable per-tier timeouts), verify BF16 support, probe VRAM, system RAM, and NVENC availability, and return safe DataLoader and crop sizing.",
+          "description": "Try GPU or TPU tiers in priority order with orphan cleanup, BF16 verification, hardware probing, and up to a 240-second budget through automatic 150-second asynchronous handoff.",
           "details": {
             "server_id": "pilot",
-            "title": "Allocate GPU cascade"
+            "title": "Allocate GPU or TPU cascade"
           },
           "examples": [
             {
@@ -3749,7 +3749,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3763,7 +3763,7 @@
           "name": "colab_allocate_cascade",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3775,7 +3775,50 @@
             "claude",
             "codex"
           ],
-          "description": "Open the interactive Colab Pilot dashboard showing Compute Unit balance, burn rate, monthly budget guardrail, active sessions with live GPU, VRAM, system RAM, disk, and CPU telemetry, detached jobs, and alarm controls.",
+          "description": "Provision a Colab VM declaratively with apt and pip packages, rclone configuration, forwarded secrets, Drive archive pulls, post commands, and binary verification.",
+          "details": {
+            "server_id": "pilot",
+            "title": "Bootstrap Colab VM environment"
+          },
+          "examples": [
+            {
+              "evidence": "documented",
+              "expected_behavior": "Run an idempotent detached bootstrap job installing packages, pulling Drive archives, and verifying required binaries.",
+              "id": "tool-colab-bootstrap",
+              "input_or_trigger": "Install ffmpeg and rclone, configure Drive access, and extract dataset.tar on session train-v10.",
+              "platform": "claude-code",
+              "prerequisites": [
+                "Have an active Colab session and local rclone configuration."
+              ],
+              "sources": [
+                {
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/colab-pilot-ai-plugin"
+                }
+              ],
+              "title": "Bootstrap a Colab VM environment"
+            }
+          ],
+          "id": "mcp_tool:colab_bootstrap",
+          "kind": "mcp_tool",
+          "name": "colab_bootstrap",
+          "sources": [
+            {
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "locator": "",
+              "path": "api/colab-pilot/tools.json",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Open the interactive Colab Pilot dashboard showing Compute Unit balance, burn rate, one-fifth monthly budget guardrail, active sessions with live GPU, VRAM, system RAM, disk, and CPU telemetry, detached jobs, and alarm controls.",
           "details": {
             "server_id": "pilot",
             "title": "Open Colab Pilot dashboard"
@@ -3792,7 +3835,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3806,7 +3849,7 @@
           "name": "colab_dashboard",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3818,7 +3861,7 @@
             "claude",
             "codex"
           ],
-          "description": "Run a bounded one-shot shell command or Python snippet on a Colab VM (auto-routing over SSH when the kernel is busy) with optional safe PID cleanup and file glob removal.",
+          "description": "Run a bounded one-shot shell command or Python snippet on a Colab VM with smart SSH routing, automatic WebSocket-drop failover, and safe process or glob cleanup.",
           "details": {
             "server_id": "pilot",
             "title": "Run bounded remote command"
@@ -3835,7 +3878,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3849,7 +3892,50 @@
           "name": "colab_exec",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "locator": "",
+              "path": "api/colab-pilot/tools.json",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Perform fast HTTP REST filesystem actions (ls, stat, read_text, read_tail, read_json, mkdir, rm, and glob) on a Colab VM without WebSockets.",
+          "details": {
+            "server_id": "pilot",
+            "title": "Run REST filesystem operations"
+          },
+          "examples": [
+            {
+              "evidence": "documented",
+              "expected_behavior": "Use HTTP REST to list directories, stat paths, tail logs, or parse JSON files without opening a WebSocket.",
+              "id": "tool-colab-fs",
+              "input_or_trigger": "List files under /content/out and read metrics.json on session train-v10.",
+              "platform": "codex",
+              "prerequisites": [
+                "Have an active Colab session."
+              ],
+              "sources": [
+                {
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/colab-pilot-ai-plugin"
+                }
+              ],
+              "title": "Inspect remote VM files over REST"
+            }
+          ],
+          "id": "mcp_tool:colab_fs",
+          "kind": "mcp_tool",
+          "name": "colab_fs",
+          "sources": [
+            {
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3878,7 +3964,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3892,7 +3978,7 @@
           "name": "colab_keep_warm",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3904,10 +3990,10 @@
             "claude",
             "codex"
           ],
-          "description": "Launch a local or already-staged remote Python script detached with nohup, cwd and custom log mirroring, warm-chain process cleanup, carriage-return log normalization, and 10-second GPU heartbeat status.",
+          "description": "Launch a local, remote, or inline Python or Bash script (or a Drive-watching consumer daemon) detached with nohup, setup commands, rolling tail logs, Drive checkpoint mirroring, and keepalive.",
           "details": {
             "server_id": "pilot",
-            "title": "Launch detached job"
+            "title": "Launch detached job or Drive watcher"
           },
           "examples": [
             {
@@ -3921,7 +4007,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3935,7 +4021,7 @@
           "name": "colab_launch_detached",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3947,10 +4033,10 @@
             "claude",
             "codex"
           ],
-          "description": "Configure rclone and mount Google Drive headlessly on a Colab VM with workload-tuned VFS flags and optional secret forwarding.",
+          "description": "Configure rclone headlessly on a Colab VM (defaulting to config_only for direct copies, or optional random_seek and streaming mounts with fusermount3 support) and forward environment secrets.",
           "details": {
             "server_id": "pilot",
-            "title": "Mount Google Drive with rclone"
+            "title": "Configure or mount rclone Drive"
           },
           "examples": [
             {
@@ -3964,7 +4050,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3978,7 +4064,7 @@
           "name": "colab_mount_rclone",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3990,10 +4076,10 @@
             "claude",
             "codex"
           ],
-          "description": "Poll a detached Colab job, background Drive transfer, or ad-hoc process, log path, and artifacts directory with live GPU, VRAM, RAM, and disk telemetry.",
+          "description": "Poll a detached Colab job (using REST status JSON, rolling tail logs, and post-teardown Drive fallback), transfer, allocation, shard run, watchdog, or ad-hoc process and log path.",
           "details": {
             "server_id": "pilot",
-            "title": "Poll detached job"
+            "title": "Poll detached job or background task"
           },
           "examples": [
             {
@@ -4007,7 +4093,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4021,7 +4107,7 @@
           "name": "colab_poll_job",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4033,7 +4119,7 @@
             "claude",
             "codex"
           ],
-          "description": "Clear sys.last_traceback, IPython Out caches, optional globals, and torch.cuda.empty_cache to reclaim VRAM after a failed cell.",
+          "description": "Clear sys.last_traceback, IPython Out caches, optional globals, and torch.cuda.empty_cache inside the Jupyter kernel to reclaim VRAM after a failed cell.",
           "details": {
             "server_id": "pilot",
             "title": "Reset zombie VRAM"
@@ -4050,7 +4136,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4064,7 +4150,7 @@
           "name": "colab_reset_vram",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4076,10 +4162,96 @@
             "claude",
             "codex"
           ],
-          "description": "Transfer single or batch files between workstation, Google Drive, and Colab VMs with auto-mkdir direct upload, async Drive staging, remote_glob downloads, and headless drive_pull archive extraction.",
+          "description": "Restart a Jupyter kernel over REST, resolve a session web URL, adopt an untracked server orphan, or refresh runtime proxy tokens.",
           "details": {
             "server_id": "pilot",
-            "title": "Transfer files safely"
+            "title": "Control Colab session lifecycle"
+          },
+          "examples": [
+            {
+              "evidence": "documented",
+              "expected_behavior": "Restart the kernel over HTTP REST, return the Colab web URL, adopt an orphan endpoint, or refresh proxy tokens.",
+              "id": "tool-colab-session-control",
+              "input_or_trigger": "Restart the kernel on session train-v10 or fetch its Colab web URL.",
+              "platform": "codex",
+              "prerequisites": [
+                "Have an active Colab session or server endpoint."
+              ],
+              "sources": [
+                {
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/colab-pilot-ai-plugin"
+                }
+              ],
+              "title": "Control Colab session lifecycle"
+            }
+          ],
+          "id": "mcp_tool:colab_session_control",
+          "kind": "mcp_tool",
+          "name": "colab_session_control",
+          "sources": [
+            {
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "locator": "",
+              "path": "api/colab-pilot/tools.json",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Launch, inspect, or stop isolated parallel CPU or GPU Colab shard workers with automatic output download, tar and manifest merge, and guaranteed VM teardown.",
+          "details": {
+            "server_id": "pilot",
+            "title": "Run parallel Colab shards"
+          },
+          "examples": [
+            {
+              "evidence": "documented",
+              "expected_behavior": "Start an asynchronous shard orchestrator with isolated session configs, archive merge, and guaranteed VM teardown.",
+              "id": "tool-colab-shard-run",
+              "input_or_trigger": "Run extract.py across 5 parallel CPU Colab shards and merge the resulting tar archives.",
+              "platform": "claude-code",
+              "prerequisites": [
+                "Provide a shard-aware Python script."
+              ],
+              "sources": [
+                {
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/colab-pilot-ai-plugin"
+                }
+              ],
+              "title": "Run parallel Colab shard workers"
+            }
+          ],
+          "id": "mcp_tool:colab_shard_run",
+          "kind": "mcp_tool",
+          "name": "colab_shard_run",
+          "sources": [
+            {
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "locator": "",
+              "path": "api/colab-pilot/tools.json",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Move single or batch files across workstation, Google Drive, and Colab VMs using upload, download, drive_to_vm, vm_to_drive, drive_to_local, drive_ls, remote_glob, and multi-VM code_bundle.",
+          "details": {
+            "server_id": "pilot",
+            "title": "Transfer files across workstation, Drive, and VMs"
           },
           "examples": [
             {
@@ -4093,7 +4265,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4107,7 +4279,50 @@
           "name": "colab_smart_transfer",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "locator": "",
+              "path": "api/colab-pilot/tools.json",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Return text-only Compute Unit balance, active sessions, orphan assignments, detached jobs, transfers, leases, and optional telemetry without opening the dashboard UI.",
+          "details": {
+            "server_id": "pilot",
+            "title": "Check lightweight Colab status"
+          },
+          "examples": [
+            {
+              "evidence": "documented",
+              "expected_behavior": "Return text-only Compute Unit balance, active sessions, orphan reconciliation status, and tracked background jobs.",
+              "id": "tool-colab-status",
+              "input_or_trigger": "Check active Colab sessions, orphans, and Compute Unit balance without opening the dashboard.",
+              "platform": "claude-code",
+              "prerequisites": [
+                "Authenticate the colab command-line tool."
+              ],
+              "sources": [
+                {
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/colab-pilot-ai-plugin"
+                }
+              ],
+              "title": "Check lightweight Colab status"
+            }
+          ],
+          "id": "mcp_tool:colab_status",
+          "kind": "mcp_tool",
+          "name": "colab_status",
+          "sources": [
+            {
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4136,7 +4351,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4150,7 +4365,7 @@
           "name": "colab_stop_all",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4179,7 +4394,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4193,7 +4408,50 @@
           "name": "colab_wakeup_alarm",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "locator": "",
+              "path": "api/colab-pilot/tools.json",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Start, inspect, or stop an active stall, error, VM-reachability, or Drive-artifact watchdog with optional wakeup alarm and automatic session stop.",
+          "details": {
+            "server_id": "pilot",
+            "title": "Control background job watchdog"
+          },
+          "examples": [
+            {
+              "evidence": "documented",
+              "expected_behavior": "Launch a tracked background watchdog process pollable through colab_poll_job or colab_watch status.",
+              "id": "tool-colab-watch",
+              "input_or_trigger": "Watch detached job job-1234 and trigger the wakeup alarm when it finishes or stalls.",
+              "platform": "codex",
+              "prerequisites": [
+                "Start a detached job or specify a Drive artifact path."
+              ],
+              "sources": [
+                {
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/colab-pilot-ai-plugin"
+                }
+              ],
+              "title": "Start a background job watchdog"
+            }
+          ],
+          "id": "mcp_tool:colab_watch",
+          "kind": "mcp_tool",
+          "name": "colab_watch",
+          "sources": [
+            {
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4222,7 +4480,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "plugins/colab-pilot/skills/colab-pilot/SKILL.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4236,7 +4494,7 @@
           "name": "colab-pilot",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-pilot/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4265,7 +4523,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "plugins/colab-pilot/skills/colab-shard-cpu/SKILL.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4279,7 +4537,7 @@
           "name": "colab-shard-cpu",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-shard-cpu/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4308,7 +4566,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "plugins/colab-pilot/skills/colab-train/SKILL.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4322,7 +4580,7 @@
           "name": "colab-train",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-train/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4351,7 +4609,7 @@
               ],
               "sources": [
                 {
-                  "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                  "commit": "9922345658f496d898c049e147201d700db7ffec",
                   "locator": "",
                   "path": "plugins/colab-pilot/skills/colab-watch/SKILL.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4365,7 +4623,7 @@
           "name": "colab-watch",
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-watch/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4378,7 +4636,7 @@
         "hook_actions": 3,
         "hook_events": 3,
         "mcp_servers": 1,
-        "mcp_tools": 11,
+        "mcp_tools": 17,
         "skills": 4,
         "standalone_commands": 0
       },
@@ -4395,7 +4653,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-pilot/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4414,7 +4672,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-train/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4433,7 +4691,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-shard-cpu/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4452,7 +4710,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-watch/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4462,7 +4720,7 @@
         },
         {
           "evidence": "documented",
-          "expected_behavior": "Start the local stdio pilot MCP server and expose all 11 Colab orchestration tools.",
+          "expected_behavior": "Start the local stdio pilot MCP server and expose all 17 Colab orchestration tools.",
           "id": "mcp-server-pilot",
           "input_or_trigger": "Open the Colab Pilot dashboard and inspect active sessions.",
           "platform": "claude-code",
@@ -4471,7 +4729,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4490,7 +4748,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4509,7 +4767,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4528,7 +4786,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4547,7 +4805,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4566,7 +4824,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4585,7 +4843,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4604,7 +4862,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4623,7 +4881,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4642,7 +4900,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4661,13 +4919,127 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             }
           ],
           "title": "Stop all active Colab VMs"
+        },
+        {
+          "evidence": "documented",
+          "expected_behavior": "Return text-only Compute Unit balance, active sessions, orphan reconciliation status, and tracked background jobs.",
+          "id": "tool-colab-status",
+          "input_or_trigger": "Check active Colab sessions, orphans, and Compute Unit balance without opening the dashboard.",
+          "platform": "claude-code",
+          "prerequisites": [
+            "Authenticate the colab command-line tool."
+          ],
+          "sources": [
+            {
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            }
+          ],
+          "title": "Check lightweight Colab status"
+        },
+        {
+          "evidence": "documented",
+          "expected_behavior": "Use HTTP REST to list directories, stat paths, tail logs, or parse JSON files without opening a WebSocket.",
+          "id": "tool-colab-fs",
+          "input_or_trigger": "List files under /content/out and read metrics.json on session train-v10.",
+          "platform": "codex",
+          "prerequisites": [
+            "Have an active Colab session."
+          ],
+          "sources": [
+            {
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            }
+          ],
+          "title": "Inspect remote VM files over REST"
+        },
+        {
+          "evidence": "documented",
+          "expected_behavior": "Run an idempotent detached bootstrap job installing packages, pulling Drive archives, and verifying required binaries.",
+          "id": "tool-colab-bootstrap",
+          "input_or_trigger": "Install ffmpeg and rclone, configure Drive access, and extract dataset.tar on session train-v10.",
+          "platform": "claude-code",
+          "prerequisites": [
+            "Have an active Colab session and local rclone configuration."
+          ],
+          "sources": [
+            {
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            }
+          ],
+          "title": "Bootstrap a Colab VM environment"
+        },
+        {
+          "evidence": "documented",
+          "expected_behavior": "Launch a tracked background watchdog process pollable through colab_poll_job or colab_watch status.",
+          "id": "tool-colab-watch",
+          "input_or_trigger": "Watch detached job job-1234 and trigger the wakeup alarm when it finishes or stalls.",
+          "platform": "codex",
+          "prerequisites": [
+            "Start a detached job or specify a Drive artifact path."
+          ],
+          "sources": [
+            {
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            }
+          ],
+          "title": "Start a background job watchdog"
+        },
+        {
+          "evidence": "documented",
+          "expected_behavior": "Start an asynchronous shard orchestrator with isolated session configs, archive merge, and guaranteed VM teardown.",
+          "id": "tool-colab-shard-run",
+          "input_or_trigger": "Run extract.py across 5 parallel CPU Colab shards and merge the resulting tar archives.",
+          "platform": "claude-code",
+          "prerequisites": [
+            "Provide a shard-aware Python script."
+          ],
+          "sources": [
+            {
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            }
+          ],
+          "title": "Run parallel Colab shard workers"
+        },
+        {
+          "evidence": "documented",
+          "expected_behavior": "Restart the kernel over HTTP REST, return the Colab web URL, adopt an orphan endpoint, or refresh proxy tokens.",
+          "id": "tool-colab-session-control",
+          "input_or_trigger": "Restart the kernel on session train-v10 or fetch its Colab web URL.",
+          "platform": "codex",
+          "prerequisites": [
+            "Have an active Colab session or server endpoint."
+          ],
+          "sources": [
+            {
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            }
+          ],
+          "title": "Control Colab session lifecycle"
         },
         {
           "evidence": "documented",
@@ -4680,7 +5052,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4699,7 +5071,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4718,7 +5090,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4737,7 +5109,7 @@
           ],
           "sources": [
             {
-              "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+              "commit": "9922345658f496d898c049e147201d700db7ffec",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4754,7 +5126,7 @@
           "format": "markdown",
           "links": {},
           "source": {
-            "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+            "commit": "9922345658f496d898c049e147201d700db7ffec",
             "locator": "",
             "path": "docs/index.md",
             "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4765,8 +5137,8 @@
       "pending_releases": [],
       "release": null,
       "repo": "swack-tools/colab-pilot-ai-plugin",
-      "source_commit": "fc027d6841956c796b6c1946169a8b270776a4df",
-      "source_version": "1.4.0",
+      "source_commit": "9922345658f496d898c049e147201d700db7ffec",
+      "source_version": "1.5.0",
       "summary": "Zero-waste Google Colab orchestration with GPU cascade provisioning, Drive staging, detached jobs, and Compute Unit leak hooks.",
       "usage": [
         {
@@ -4774,7 +5146,7 @@
             {
               "format": "markdown",
               "source": {
-                "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                "commit": "9922345658f496d898c049e147201d700db7ffec",
                 "locator": "",
                 "path": "docs/usage.md",
                 "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4791,7 +5163,7 @@
             {
               "format": "markdown",
               "source": {
-                "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                "commit": "9922345658f496d898c049e147201d700db7ffec",
                 "locator": "",
                 "path": "docs/usage.md",
                 "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4808,7 +5180,7 @@
             {
               "format": "markdown",
               "source": {
-                "commit": "fc027d6841956c796b6c1946169a8b270776a4df",
+                "commit": "9922345658f496d898c049e147201d700db7ffec",
                 "locator": "",
                 "path": "docs/usage.md",
                 "repo": "swack-tools/colab-pilot-ai-plugin"
