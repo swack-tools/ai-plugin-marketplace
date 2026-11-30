@@ -1,5 +1,5 @@
 {
-  "marketplace_commit": "bc7e5c5acce476ddcf8f262ab46021ce20ae8068",
+  "marketplace_commit": "c08f975a3be41e4c373609c593a4673d04c012fd",
   "projects": [
     {
       "accent": "#086b68",
@@ -3527,10 +3527,10 @@
             "claude",
             "codex"
           ],
-          "description": "Block interactive TTY colab commands, invalid GPU tiers, and direct uploads larger than 30 MiB.",
+          "description": "Track per-conversation session ownership and block interactive TTY colab commands, raw colab calls, invalid GPU tiers, and direct uploads larger than 30 MiB.",
           "details": {
             "event": "PreToolUse",
-            "matcher": "run_command|Bash",
+            "matcher": "run_command|Bash|mcp__.*colab.*",
             "pointer": "/hooks/PreToolUse/0/hooks/0",
             "timeout_seconds": 5,
             "type": "command"
@@ -3547,7 +3547,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3561,13 +3561,13 @@
           "name": "PreToolUse",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "/hooks/PreToolUse/0/hooks/0",
               "path": "plugins/colab-pilot/hooks/hooks.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             },
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3579,7 +3579,7 @@
             "claude",
             "codex"
           ],
-          "description": "Report active Colab sessions and Compute Unit burn rate when a session starts.",
+          "description": "Report active Colab sessions and Compute Unit burn rate only for Colab-relevant prompts or workspaces owning an active session.",
           "details": {
             "event": "SessionStart",
             "matcher": "All tools",
@@ -3599,7 +3599,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3613,13 +3613,13 @@
           "name": "SessionStart",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "/hooks/SessionStart/0/hooks/0",
               "path": "plugins/colab-pilot/hooks/hooks.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             },
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3631,7 +3631,7 @@
             "claude",
             "codex"
           ],
-          "description": "Block ending a turn while an unleased Colab VM remains allocated with no running detached job.",
+          "description": "Block ending a turn while an unleased Colab VM owned by the current conversation remains allocated with no running detached job.",
           "details": {
             "event": "Stop",
             "matcher": "All tools",
@@ -3642,16 +3642,16 @@
           "examples": [
             {
               "evidence": "documented",
-              "expected_behavior": "Block stopping and instruct the agent to call colab_stop_all or colab_keep_warm.",
+              "expected_behavior": "Block stopping only for sessions owned by the current conversation and instruct the agent to call colab_stop_all or colab_keep_warm.",
               "id": "hook-stop",
-              "input_or_trigger": "Finish a turn while an unleased Colab VM is still running.",
+              "input_or_trigger": "Finish a turn while an unleased Colab VM owned by the current conversation is still running.",
               "platform": "claude-code",
               "prerequisites": [
                 "Enable Colab Pilot lifecycle hooks."
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3665,13 +3665,13 @@
           "name": "Stop",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "/hooks/Stop/0/hooks/0",
               "path": "plugins/colab-pilot/hooks/hooks.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             },
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3700,7 +3700,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3714,13 +3714,13 @@
           "name": "pilot",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "plugins/colab-pilot/.mcp.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             },
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3749,7 +3749,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3763,7 +3763,7 @@
           "name": "colab_allocate_cascade",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3792,7 +3792,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3806,7 +3806,7 @@
           "name": "colab_bootstrap",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3835,7 +3835,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3849,7 +3849,7 @@
           "name": "colab_dashboard",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3878,7 +3878,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3892,7 +3892,7 @@
           "name": "colab_exec",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3921,7 +3921,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3935,7 +3935,7 @@
           "name": "colab_fs",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3964,7 +3964,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3978,7 +3978,7 @@
           "name": "colab_keep_warm",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4007,7 +4007,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4021,7 +4021,7 @@
           "name": "colab_launch_detached",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4050,7 +4050,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4064,7 +4064,7 @@
           "name": "colab_mount_rclone",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4093,7 +4093,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4107,7 +4107,7 @@
           "name": "colab_poll_job",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4136,7 +4136,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4150,7 +4150,7 @@
           "name": "colab_reset_vram",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4179,7 +4179,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4193,7 +4193,7 @@
           "name": "colab_session_control",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4222,7 +4222,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4236,7 +4236,7 @@
           "name": "colab_shard_run",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4265,7 +4265,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4279,7 +4279,7 @@
           "name": "colab_smart_transfer",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4308,7 +4308,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4322,7 +4322,7 @@
           "name": "colab_status",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4351,7 +4351,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4365,7 +4365,7 @@
           "name": "colab_stop_all",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4394,7 +4394,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4408,7 +4408,7 @@
           "name": "colab_wakeup_alarm",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4437,7 +4437,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4451,7 +4451,7 @@
           "name": "colab_watch",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4480,7 +4480,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "plugins/colab-pilot/skills/colab-pilot/SKILL.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4494,7 +4494,7 @@
           "name": "colab-pilot",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-pilot/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4523,7 +4523,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "plugins/colab-pilot/skills/colab-shard-cpu/SKILL.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4537,7 +4537,7 @@
           "name": "colab-shard-cpu",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-shard-cpu/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4566,7 +4566,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "plugins/colab-pilot/skills/colab-train/SKILL.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4580,7 +4580,7 @@
           "name": "colab-train",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-train/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4609,7 +4609,7 @@
               ],
               "sources": [
                 {
-                  "commit": "9922345658f496d898c049e147201d700db7ffec",
+                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                   "locator": "",
                   "path": "plugins/colab-pilot/skills/colab-watch/SKILL.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4623,7 +4623,7 @@
           "name": "colab-watch",
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-watch/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4653,7 +4653,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-pilot/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4672,7 +4672,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-train/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4691,7 +4691,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-shard-cpu/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4710,7 +4710,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-watch/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4729,7 +4729,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4748,7 +4748,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4767,7 +4767,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4786,7 +4786,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4805,7 +4805,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4824,7 +4824,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4843,7 +4843,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4862,7 +4862,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4881,7 +4881,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4900,7 +4900,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4919,7 +4919,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4938,7 +4938,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4957,7 +4957,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4976,7 +4976,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4995,7 +4995,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5014,7 +5014,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5033,7 +5033,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5052,7 +5052,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5071,7 +5071,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5090,7 +5090,7 @@
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5100,16 +5100,16 @@
         },
         {
           "evidence": "documented",
-          "expected_behavior": "Block stopping and instruct the agent to call colab_stop_all or colab_keep_warm.",
+          "expected_behavior": "Block stopping only for sessions owned by the current conversation and instruct the agent to call colab_stop_all or colab_keep_warm.",
           "id": "hook-stop",
-          "input_or_trigger": "Finish a turn while an unleased Colab VM is still running.",
+          "input_or_trigger": "Finish a turn while an unleased Colab VM owned by the current conversation is still running.",
           "platform": "claude-code",
           "prerequisites": [
             "Enable Colab Pilot lifecycle hooks."
           ],
           "sources": [
             {
-              "commit": "9922345658f496d898c049e147201d700db7ffec",
+              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5126,7 +5126,7 @@
           "format": "markdown",
           "links": {},
           "source": {
-            "commit": "9922345658f496d898c049e147201d700db7ffec",
+            "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
             "locator": "",
             "path": "docs/index.md",
             "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5137,8 +5137,8 @@
       "pending_releases": [],
       "release": null,
       "repo": "swack-tools/colab-pilot-ai-plugin",
-      "source_commit": "9922345658f496d898c049e147201d700db7ffec",
-      "source_version": "1.5.0",
+      "source_commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+      "source_version": "1.5.1",
       "summary": "Zero-waste Google Colab orchestration with GPU cascade provisioning, Drive staging, detached jobs, and Compute Unit leak hooks.",
       "usage": [
         {
@@ -5146,15 +5146,15 @@
             {
               "format": "markdown",
               "source": {
-                "commit": "9922345658f496d898c049e147201d700db7ffec",
+                "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                 "locator": "",
                 "path": "docs/usage.md",
                 "repo": "swack-tools/colab-pilot-ai-plugin"
               },
-              "text": "- **Antigravity**: Install with `agy plugin install https://github.com/swack-tools/colab-pilot-ai-plugin` and invoke `/colab-pilot`, `/colab-train`, `/colab-shard-cpu`, or `/colab-watch`.\n- **Claude Code**: Add `swack-tools/ai-plugin-marketplace` and install `colab-pilot@swack-tools-community`. Invoke `/colab-pilot:colab-pilot` or ask Claude to manage your Colab run.\n- **Codex**: Add `https://github.com/swack-tools/ai-plugin-marketplace.git` and install `colab-pilot@swack-tools-community`. Invoke `$colab-pilot` or `$colab-train` in chat.\n\nSee the [installation and client setup guide](https://colab.ai.swacktech.com/install.html) for detailed walkthroughs and headless Google Drive configuration."
+              "text": "- **Antigravity**: Install with `agy plugin install https://github.com/swack-tools/colab-pilot-ai-plugin/tree/main/plugins/colab-pilot` and invoke `/colab-pilot`, `/colab-train`, `/colab-shard-cpu`, or `/colab-watch`.\n- **Claude Code**: Add `swack-tools/ai-plugin-marketplace` and install `colab-pilot@swack-tools-community`. Invoke `/colab-pilot:colab-pilot` or ask Claude to manage your Colab run.\n- **Codex**: Add `https://github.com/swack-tools/ai-plugin-marketplace.git` and install `colab-pilot@swack-tools-community`. Invoke `$colab-pilot` or `$colab-train` in chat.\n\nSee the [installation and client setup guide](https://colab.ai.swacktech.com/install.html) for detailed walkthroughs and headless Google Drive configuration."
             }
           ],
-          "notes": "Install with agy plugin install https://github.com/swack-tools/colab-pilot-ai-plugin and invoke /colab-pilot, /colab-train, /colab-shard-cpu, or /colab-watch.",
+          "notes": "Install with agy plugin install https://github.com/swack-tools/colab-pilot-ai-plugin/tree/main/plugins/colab-pilot and invoke /colab-pilot, /colab-train, /colab-shard-cpu, or /colab-watch.",
           "platform": "antigravity",
           "status": "documented"
         },
@@ -5163,12 +5163,12 @@
             {
               "format": "markdown",
               "source": {
-                "commit": "9922345658f496d898c049e147201d700db7ffec",
+                "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                 "locator": "",
                 "path": "docs/usage.md",
                 "repo": "swack-tools/colab-pilot-ai-plugin"
               },
-              "text": "- **Antigravity**: Install with `agy plugin install https://github.com/swack-tools/colab-pilot-ai-plugin` and invoke `/colab-pilot`, `/colab-train`, `/colab-shard-cpu`, or `/colab-watch`.\n- **Claude Code**: Add `swack-tools/ai-plugin-marketplace` and install `colab-pilot@swack-tools-community`. Invoke `/colab-pilot:colab-pilot` or ask Claude to manage your Colab run.\n- **Codex**: Add `https://github.com/swack-tools/ai-plugin-marketplace.git` and install `colab-pilot@swack-tools-community`. Invoke `$colab-pilot` or `$colab-train` in chat.\n\nSee the [installation and client setup guide](https://colab.ai.swacktech.com/install.html) for detailed walkthroughs and headless Google Drive configuration."
+              "text": "- **Antigravity**: Install with `agy plugin install https://github.com/swack-tools/colab-pilot-ai-plugin/tree/main/plugins/colab-pilot` and invoke `/colab-pilot`, `/colab-train`, `/colab-shard-cpu`, or `/colab-watch`.\n- **Claude Code**: Add `swack-tools/ai-plugin-marketplace` and install `colab-pilot@swack-tools-community`. Invoke `/colab-pilot:colab-pilot` or ask Claude to manage your Colab run.\n- **Codex**: Add `https://github.com/swack-tools/ai-plugin-marketplace.git` and install `colab-pilot@swack-tools-community`. Invoke `$colab-pilot` or `$colab-train` in chat.\n\nSee the [installation and client setup guide](https://colab.ai.swacktech.com/install.html) for detailed walkthroughs and headless Google Drive configuration."
             }
           ],
           "notes": "Install from swack-tools/ai-plugin-marketplace and invoke /colab-pilot:colab-pilot or ask Claude to orchestrate Colab.",
@@ -5180,12 +5180,12 @@
             {
               "format": "markdown",
               "source": {
-                "commit": "9922345658f496d898c049e147201d700db7ffec",
+                "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
                 "locator": "",
                 "path": "docs/usage.md",
                 "repo": "swack-tools/colab-pilot-ai-plugin"
               },
-              "text": "- **Antigravity**: Install with `agy plugin install https://github.com/swack-tools/colab-pilot-ai-plugin` and invoke `/colab-pilot`, `/colab-train`, `/colab-shard-cpu`, or `/colab-watch`.\n- **Claude Code**: Add `swack-tools/ai-plugin-marketplace` and install `colab-pilot@swack-tools-community`. Invoke `/colab-pilot:colab-pilot` or ask Claude to manage your Colab run.\n- **Codex**: Add `https://github.com/swack-tools/ai-plugin-marketplace.git` and install `colab-pilot@swack-tools-community`. Invoke `$colab-pilot` or `$colab-train` in chat.\n\nSee the [installation and client setup guide](https://colab.ai.swacktech.com/install.html) for detailed walkthroughs and headless Google Drive configuration."
+              "text": "- **Antigravity**: Install with `agy plugin install https://github.com/swack-tools/colab-pilot-ai-plugin/tree/main/plugins/colab-pilot` and invoke `/colab-pilot`, `/colab-train`, `/colab-shard-cpu`, or `/colab-watch`.\n- **Claude Code**: Add `swack-tools/ai-plugin-marketplace` and install `colab-pilot@swack-tools-community`. Invoke `/colab-pilot:colab-pilot` or ask Claude to manage your Colab run.\n- **Codex**: Add `https://github.com/swack-tools/ai-plugin-marketplace.git` and install `colab-pilot@swack-tools-community`. Invoke `$colab-pilot` or `$colab-train` in chat.\n\nSee the [installation and client setup guide](https://colab.ai.swacktech.com/install.html) for detailed walkthroughs and headless Google Drive configuration."
             }
           ],
           "notes": "Install from https://github.com/swack-tools/ai-plugin-marketplace.git and invoke $colab-pilot or $colab-train.",
