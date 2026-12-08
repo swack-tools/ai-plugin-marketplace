@@ -73,5 +73,12 @@
       "before": "Read my lists",
       "after": "Read your lists"
     }
+  ],
+  "agent-relay": [
+    {
+      "path": "plugins/agent-relay/skills/relay-setup/SKILL.md",
+      "before": "when the Codex CLI and its background daemon report different versions.",
+      "after": "when the Codex command-line tool and its background daemon report different versions."
+    }
   ]
 }

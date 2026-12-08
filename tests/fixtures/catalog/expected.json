@@ -1,5 +1,5 @@
 {
-  "marketplace_commit": "c08f975a3be41e4c373609c593a4673d04c012fd",
+  "marketplace_commit": "597ebba98c325010356c43d39892a453e974786e",
   "projects": [
     {
       "accent": "#086b68",
@@ -3547,7 +3547,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3561,13 +3561,19 @@
           "name": "PreToolUse",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "/hooks/PreToolUse/0/hooks/0",
               "path": "plugins/colab-pilot/hooks/hooks.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             },
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
+              "locator": "/hooks/PreToolUse/0/hooks/0",
+              "path": "plugins/colab-pilot/hooks/codex-hooks.json",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            },
+            {
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3599,7 +3605,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3613,13 +3619,19 @@
           "name": "SessionStart",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "/hooks/SessionStart/0/hooks/0",
               "path": "plugins/colab-pilot/hooks/hooks.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             },
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
+              "locator": "/hooks/SessionStart/0/hooks/0",
+              "path": "plugins/colab-pilot/hooks/codex-hooks.json",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            },
+            {
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3651,7 +3663,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3665,13 +3677,19 @@
           "name": "Stop",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "/hooks/Stop/0/hooks/0",
               "path": "plugins/colab-pilot/hooks/hooks.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             },
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
+              "locator": "/hooks/Stop/0/hooks/0",
+              "path": "plugins/colab-pilot/hooks/codex-hooks.json",
+              "repo": "swack-tools/colab-pilot-ai-plugin"
+            },
+            {
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3700,7 +3718,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3714,13 +3732,13 @@
           "name": "pilot",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "plugins/colab-pilot/.mcp.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
             },
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3749,7 +3767,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3763,7 +3781,7 @@
           "name": "colab_allocate_cascade",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3792,7 +3810,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3806,7 +3824,7 @@
           "name": "colab_bootstrap",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3835,7 +3853,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3849,7 +3867,7 @@
           "name": "colab_dashboard",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3878,7 +3896,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3892,7 +3910,7 @@
           "name": "colab_exec",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3921,7 +3939,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3935,7 +3953,7 @@
           "name": "colab_fs",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3964,7 +3982,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -3978,7 +3996,7 @@
           "name": "colab_keep_warm",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4007,7 +4025,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4021,7 +4039,7 @@
           "name": "colab_launch_detached",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4050,7 +4068,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4064,7 +4082,7 @@
           "name": "colab_mount_rclone",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4093,7 +4111,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4107,7 +4125,7 @@
           "name": "colab_poll_job",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4136,7 +4154,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4150,7 +4168,7 @@
           "name": "colab_reset_vram",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4179,7 +4197,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4193,7 +4211,7 @@
           "name": "colab_session_control",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4222,7 +4240,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4236,7 +4254,7 @@
           "name": "colab_shard_run",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4265,7 +4283,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4279,7 +4297,7 @@
           "name": "colab_smart_transfer",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4308,7 +4326,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4322,7 +4340,7 @@
           "name": "colab_status",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4351,7 +4369,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4365,7 +4383,7 @@
           "name": "colab_stop_all",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4394,7 +4412,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4408,7 +4426,7 @@
           "name": "colab_wakeup_alarm",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4437,7 +4455,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "docs/reference.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4451,7 +4469,7 @@
           "name": "colab_watch",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "api/colab-pilot/tools.json",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4480,7 +4498,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "plugins/colab-pilot/skills/colab-pilot/SKILL.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4494,7 +4512,7 @@
           "name": "colab-pilot",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-pilot/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4523,7 +4541,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "plugins/colab-pilot/skills/colab-shard-cpu/SKILL.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4537,7 +4555,7 @@
           "name": "colab-shard-cpu",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-shard-cpu/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4566,7 +4584,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "plugins/colab-pilot/skills/colab-train/SKILL.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4580,7 +4598,7 @@
           "name": "colab-train",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-train/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4609,7 +4627,7 @@
               ],
               "sources": [
                 {
-                  "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                  "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                   "locator": "",
                   "path": "plugins/colab-pilot/skills/colab-watch/SKILL.md",
                   "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4623,7 +4641,7 @@
           "name": "colab-watch",
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-watch/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4653,7 +4671,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-pilot/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4672,7 +4690,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-train/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4691,7 +4709,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-shard-cpu/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4710,7 +4728,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "plugins/colab-pilot/skills/colab-watch/SKILL.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4729,7 +4747,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4748,7 +4766,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4767,7 +4785,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4786,7 +4804,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4805,7 +4823,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4824,7 +4842,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4843,7 +4861,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4862,7 +4880,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4881,7 +4899,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4900,7 +4918,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4919,7 +4937,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4938,7 +4956,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4957,7 +4975,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4976,7 +4994,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -4995,7 +5013,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5014,7 +5032,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5033,7 +5051,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5052,7 +5070,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5071,7 +5089,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5090,7 +5108,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5109,7 +5127,7 @@
           ],
           "sources": [
             {
-              "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+              "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
               "locator": "",
               "path": "docs/reference.md",
               "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5126,7 +5144,7 @@
           "format": "markdown",
           "links": {},
           "source": {
-            "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+            "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
             "locator": "",
             "path": "docs/index.md",
             "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5137,8 +5155,8 @@
       "pending_releases": [],
       "release": null,
       "repo": "swack-tools/colab-pilot-ai-plugin",
-      "source_commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
-      "source_version": "1.5.1",
+      "source_commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
+      "source_version": "1.6.0",
       "summary": "Zero-waste Google Colab orchestration with GPU cascade provisioning, Drive staging, detached jobs, and Compute Unit leak hooks.",
       "usage": [
         {
@@ -5146,7 +5164,7 @@
             {
               "format": "markdown",
               "source": {
-                "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                 "locator": "",
                 "path": "docs/usage.md",
                 "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5163,7 +5181,7 @@
             {
               "format": "markdown",
               "source": {
-                "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                 "locator": "",
                 "path": "docs/usage.md",
                 "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5180,7 +5198,7 @@
             {
               "format": "markdown",
               "source": {
-                "commit": "f2a141e5ed6191791acb7c6ef91373eecd95f344",
+                "commit": "86b59dd4836ceeedddb2ce049bad7af5c62a8379",
                 "locator": "",
                 "path": "docs/usage.md",
                 "repo": "swack-tools/colab-pilot-ai-plugin"
@@ -5197,6 +5215,1395 @@
           "notes": "The repository does not document a Slack integration.",
           "platform": "slack",
           "status": "not_documented"
+        }
+      ]
+    },
+    {
+      "accent": "#1f3a5f",
+      "capabilities": [
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Register the session in the local relay registry and announce its relay address in session context.",
+          "details": {
+            "event": "SessionStart",
+            "matcher": "All tools",
+            "pointer": "/hooks/SessionStart/0/hooks/0",
+            "timeout_seconds": 15,
+            "type": "command"
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Register the session in the local relay registry and announce its relay address in session context.",
+              "id": "hook-SessionStart-0-0",
+              "input_or_trigger": "A new Claude Code or Codex session starts with Agent Relay enabled.",
+              "platform": "Supported Claude or Codex client",
+              "prerequisites": [
+                "Enable Agent Relay lifecycle hooks in Claude Code or Codex."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "plugins/agent-relay/hooks/hooks.json",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                },
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Example trigger"
+            }
+          ],
+          "id": "hook:SessionStart:0:0",
+          "kind": "hook",
+          "name": "SessionStart",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "/hooks/SessionStart/0/hooks/0",
+              "path": "plugins/agent-relay/hooks/hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "/hooks/SessionStart/0/hooks/0",
+              "path": "plugins/agent-relay/hooks/codex-hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude"
+          ],
+          "description": "Start the asynchronous mailbox watcher so incoming relay messages can wake an idle Claude Code session.",
+          "details": {
+            "event": "SessionStart",
+            "matcher": "All tools",
+            "pointer": "/hooks/SessionStart/0/hooks/1",
+            "timeout_seconds": 3600,
+            "type": "command"
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Start the asynchronous mailbox watcher so incoming relay messages can wake an idle Claude Code session.",
+              "id": "hook-SessionStart-0-1",
+              "input_or_trigger": "A Claude Code session finishes startup initialization and opens its relay mailbox.",
+              "platform": "claude-code",
+              "prerequisites": [
+                "Enable Agent Relay lifecycle hooks in Claude Code."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "plugins/agent-relay/hooks/hooks.json",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                },
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Example trigger"
+            }
+          ],
+          "id": "hook:SessionStart:0:1",
+          "kind": "hook",
+          "name": "SessionStart",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "/hooks/SessionStart/0/hooks/1",
+              "path": "plugins/agent-relay/hooks/hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Update session registration state to idle so peers can see the session is ready for new messages.",
+          "details": {
+            "event": "Stop",
+            "matcher": "All tools",
+            "pointer": "/hooks/Stop/0/hooks/0",
+            "timeout_seconds": 15,
+            "type": "command"
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Update session registration state to idle so peers can see the session is ready for new messages.",
+              "id": "hook-Stop-0-0",
+              "input_or_trigger": "A Claude Code or Codex session completes a turn.",
+              "platform": "Supported Claude or Codex client",
+              "prerequisites": [
+                "Enable Agent Relay lifecycle hooks in Claude Code or Codex."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "plugins/agent-relay/hooks/hooks.json",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                },
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Example trigger"
+            }
+          ],
+          "id": "hook:Stop:0:0",
+          "kind": "hook",
+          "name": "Stop",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "/hooks/Stop/0/hooks/0",
+              "path": "plugins/agent-relay/hooks/hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "/hooks/Stop/0/hooks/0",
+              "path": "plugins/agent-relay/hooks/codex-hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude"
+          ],
+          "description": "Restart the asynchronous mailbox watcher to wake the idle Claude Code session when a new message arrives.",
+          "details": {
+            "event": "Stop",
+            "matcher": "All tools",
+            "pointer": "/hooks/Stop/0/hooks/1",
+            "timeout_seconds": 3600,
+            "type": "command"
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Restart the asynchronous mailbox watcher to wake the idle Claude Code session when a new message arrives.",
+              "id": "hook-Stop-0-1",
+              "input_or_trigger": "A Claude Code session becomes idle after finishing a turn.",
+              "platform": "claude-code",
+              "prerequisites": [
+                "Enable Agent Relay lifecycle hooks in Claude Code."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "plugins/agent-relay/hooks/hooks.json",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                },
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Example trigger"
+            }
+          ],
+          "id": "hook:Stop:0:1",
+          "kind": "hook",
+          "name": "Stop",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "/hooks/Stop/0/hooks/1",
+              "path": "plugins/agent-relay/hooks/hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Mark the session busy and deliver pending relayed mailbox messages into the turn context.",
+          "details": {
+            "event": "UserPromptSubmit",
+            "matcher": "All tools",
+            "pointer": "/hooks/UserPromptSubmit/0/hooks/0",
+            "timeout_seconds": 15,
+            "type": "command"
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Mark the session busy and deliver pending relayed mailbox messages into the turn context.",
+              "id": "hook-UserPromptSubmit-0-0",
+              "input_or_trigger": "A user submits a prompt in a Claude Code or Codex session with queued mailbox messages.",
+              "platform": "Supported Claude or Codex client",
+              "prerequisites": [
+                "Enable Agent Relay lifecycle hooks in Claude Code or Codex."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "plugins/agent-relay/hooks/hooks.json",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                },
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Example trigger"
+            }
+          ],
+          "id": "hook:UserPromptSubmit:0:0",
+          "kind": "hook",
+          "name": "UserPromptSubmit",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "/hooks/UserPromptSubmit/0/hooks/0",
+              "path": "plugins/agent-relay/hooks/hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "/hooks/UserPromptSubmit/0/hooks/0",
+              "path": "plugins/agent-relay/hooks/codex-hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Local stdio MCP server providing 7 agent-relay tools and the interactive Relay Map pew-pew dashboard.",
+          "details": {
+            "endpoint": null,
+            "transport": "stdio"
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Expose the seven model-visible relay tools and the interactive Relay Map dashboard UI resource.",
+              "id": "mcp_server-relay",
+              "input_or_trigger": "Connect the bundled relay MCP server and open the Relay Map dashboard.",
+              "platform": "Supported Claude or Codex client",
+              "prerequisites": [
+                "Enable the Agent Relay plugin and its bundled relay stdio MCP server."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                },
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "plugins/agent-relay/.mcp.json",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Example request"
+            }
+          ],
+          "id": "mcp_server:relay",
+          "kind": "mcp_server",
+          "name": "relay",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/.mcp.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Preview or send a broadcast message to all live agents, a pool, or selected agents through agent-relay.",
+          "details": {
+            "server_id": "relay",
+            "title": "Broadcast to agents"
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Return the resolved recipient list in dry-run preview mode, then deliver the broadcast when confirmed.",
+              "id": "mcp_tool-relay_broadcast",
+              "input_or_trigger": "Preview a broadcast message to all waiting agent sessions before sending it.",
+              "platform": "Supported Claude or Codex client",
+              "prerequisites": [
+                "Connect the bundled relay MCP server."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                },
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "api/agent-relay/tools.json",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Example request"
+            }
+          ],
+          "id": "mcp_tool:relay_broadcast",
+          "kind": "mcp_tool",
+          "name": "relay_broadcast",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Inspect pending relayed messages in a local Claude Code or pi session mailbox.",
+          "details": {
+            "server_id": "relay",
+            "title": "Inspect session inbox"
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "List queued incoming relay messages and sender addresses for the requested session.",
+              "id": "mcp_tool-relay_inbox",
+              "input_or_trigger": "Inspect pending messages in the local Claude Code session mailbox.",
+              "platform": "Supported Claude or Codex client",
+              "prerequisites": [
+                "Connect the bundled relay MCP server on the host with the target mailbox."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                },
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "api/agent-relay/tools.json",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Example request"
+            }
+          ],
+          "id": "mcp_tool:relay_inbox",
+          "kind": "mcp_tool",
+          "name": "relay_inbox",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Open the interactive Relay Map pew-pew dashboard showing live Claude Code, Codex, Antigravity, opencode, and pi sessions, message arcs, health alerts, token burn, and broadcast controls.",
+          "details": {
+            "server_id": "relay",
+            "title": "Open Relay Map dashboard"
+          },
+          "examples": [
+            {
+              "evidence": "documented",
+              "expected_behavior": "Return the fleet summary and render ui://agent-relay/relay-map.html.",
+              "id": "tool-relay-map",
+              "input_or_trigger": "Show the Relay Map dashboard filtered to waiting agents.",
+              "platform": "claude-code",
+              "prerequisites": [
+                "Connect the relay MCP server."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Open Relay Map from MCP"
+            }
+          ],
+          "id": "mcp_tool:relay_map",
+          "kind": "mcp_tool",
+          "name": "relay_map",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Read recent assistant replies from a Claude Code, Codex, Antigravity, opencode, or pi session.",
+          "details": {
+            "server_id": "relay",
+            "title": "Read recent agent replies"
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Fetch recent assistant turns from the target session locally or over SSH without sending a new prompt.",
+              "id": "mcp_tool-relay_read_reply",
+              "input_or_trigger": "Read the latest assistant reply from the billing Codex session on laptop.",
+              "platform": "Supported Claude or Codex client",
+              "prerequisites": [
+                "Connect the bundled relay MCP server and specify the target session address."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                },
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "api/agent-relay/tools.json",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Example request"
+            }
+          ],
+          "id": "mcp_tool:relay_read_reply",
+          "kind": "mcp_tool",
+          "name": "relay_read_reply",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Send a relayed message to a live agent session on this computer or over ssh, optionally waiting for a reply.",
+          "details": {
+            "server_id": "relay",
+            "title": "Send relayed message"
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Deliver the relayed message to the target session, report the delivery route, and optionally wait for the reply.",
+              "id": "mcp_tool-relay_send",
+              "input_or_trigger": "Send a review request to the billing Codex session on laptop and wait for its reply.",
+              "platform": "Supported Claude or Codex client",
+              "prerequisites": [
+                "Connect the bundled relay MCP server and confirm the target session address."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                },
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "api/agent-relay/tools.json",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Example request"
+            }
+          ],
+          "id": "mcp_tool:relay_send",
+          "kind": "mcp_tool",
+          "name": "relay_send",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "List live Claude Code, Codex, Antigravity, opencode, and pi sessions on this computer or over ssh.",
+          "details": {
+            "server_id": "relay",
+            "title": "List live agent sessions"
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Return active and recent sessions across supported clients with addresses, states, and hosts.",
+              "id": "mcp_tool-relay_sessions",
+              "input_or_trigger": "List live agent sessions running locally and on laptop.",
+              "platform": "Supported Claude or Codex client",
+              "prerequisites": [
+                "Connect the bundled relay MCP server and configure SSH access for remote hosts."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                },
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "api/agent-relay/tools.json",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Example request"
+            }
+          ],
+          "id": "mcp_tool:relay_sessions",
+          "kind": "mcp_tool",
+          "name": "relay_sessions",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Read an agent session's recorded transcript (flattened turns or raw JSONL tail) from the collector's recorded transcript path.",
+          "details": {
+            "server_id": "relay",
+            "title": "Read session transcript"
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Return flattened conversation turns or raw JSONL tail lines from the session collector transcript path.",
+              "id": "mcp_tool-relay_transcript",
+              "input_or_trigger": "Read the recorded transcript for a live agent session.",
+              "platform": "Supported Claude or Codex client",
+              "prerequisites": [
+                "Connect the bundled relay MCP server."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "docs/reference.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                },
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "api/agent-relay/tools.json",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Example request"
+            }
+          ],
+          "id": "mcp_tool:relay_transcript",
+          "kind": "mcp_tool",
+          "name": "relay_transcript",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Use when an agent-relay-message block, a \"relayed from another AI agent session\" note, or a queued or system message from another Claude Code, Codex, Antigravity, opencode or pi session appears in this conversation, or when the user asks to check this session's relay inbox or reply to another agent.",
+          "details": {
+            "disable_model_invocation": false,
+            "user_invocable": true
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Inspect pending mailbox messages, complete safe requests within scope or ask confirmation for risky actions, and reply to the sender.",
+              "id": "skill-handle-relay-message",
+              "input_or_trigger": "/agent-relay:handle-relay-message Check this session's relay inbox and handle any pending requests from peer agents.",
+              "platform": "claude-code",
+              "prerequisites": [
+                "Install Agent Relay in a supported client so this session has a registered mailbox and address."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "plugins/agent-relay/skills/handle-relay-message/SKILL.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Try this workflow"
+            }
+          ],
+          "id": "skill:handle-relay-message",
+          "kind": "skill",
+          "name": "handle-relay-message",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/skills/handle-relay-message/SKILL.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Use when the user asks which Claude Code, Codex, Antigravity, opencode or pi sessions are running, on this computer or another one reachable over ssh (for example \"what's open on laptop\", \"find the billing Codex window\"), or before messaging a session whose address is not known yet.",
+          "details": {
+            "disable_model_invocation": false,
+            "user_invocable": true
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Run the session discovery command locally and over SSH, then report live sessions with their state and relay addresses.",
+              "id": "skill-list-sessions",
+              "input_or_trigger": "/agent-relay:list-sessions List active Claude Code, Codex, and Antigravity sessions on this computer and on laptop.",
+              "platform": "claude-code",
+              "prerequisites": [
+                "Install Agent Relay and configure key-based SSH for any remote computer."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "plugins/agent-relay/skills/list-sessions/SKILL.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Try this workflow"
+            }
+          ],
+          "id": "skill:list-sessions",
+          "kind": "skill",
+          "name": "list-sessions",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/skills/list-sessions/SKILL.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Use when the user asks to send a message, prompt, task, review result, or file to another running Claude Code, Codex, Antigravity, opencode or pi session (desktop app or terminal), on this computer or another one over ssh, or to ask another session a question and bring back its answer.",
+          "details": {
+            "disable_model_invocation": false,
+            "user_invocable": true
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Resolve the target address, send the relayed message with a reply address, and wait for the target response or report delivery status.",
+              "id": "skill-message-session",
+              "input_or_trigger": "/agent-relay:message-session Ask the billing Codex session on laptop whether its tests pass and wait for the answer.",
+              "platform": "claude-code",
+              "prerequisites": [
+                "Install Agent Relay on this host and ensure the target session is reachable locally or over SSH."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "plugins/agent-relay/skills/message-session/SKILL.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Try this workflow"
+            }
+          ],
+          "id": "skill:message-session",
+          "kind": "skill",
+          "name": "message-session",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/skills/message-session/SKILL.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Open the interactive Relay Map pew-pew dashboard via MCP (or run the standalone Rust/WASM hub) to inspect live Claude Code, Codex, Antigravity, opencode, and pi sessions, health alerts, token burn, transcripts, and broadcasts.",
+          "details": {
+            "disable_model_invocation": false,
+            "user_invocable": true
+          },
+          "examples": [
+            {
+              "evidence": "documented",
+              "expected_behavior": "Launch the interactive Relay Map MCP App showing live agents, message arcs, health alerts, and token burn.",
+              "id": "skill-relay-map",
+              "input_or_trigger": "/agent-relay:relay-map Open the Relay Map dashboard to inspect live agents and message traffic.",
+              "platform": "claude-code",
+              "prerequisites": [
+                "Enable the Agent Relay plugin and its bundled relay MCP server."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "plugins/agent-relay/skills/relay-map/SKILL.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Open the Relay Map pew-pew dashboard"
+            }
+          ],
+          "id": "skill:relay-map",
+          "kind": "skill",
+          "name": "relay-map",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/skills/relay-map/SKILL.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        },
+        {
+          "clients": [
+            "claude",
+            "codex"
+          ],
+          "description": "Use when agent-relay cannot reach a session or computer, when setting it up across computers (ssh aliases, reply addresses), when Codex hooks need trusting, or when the Codex command-line tool and its background daemon report different versions.",
+          "details": {
+            "disable_model_invocation": false,
+            "user_invocable": true
+          },
+          "examples": [
+            {
+              "evidence": "reviewed_illustration",
+              "expected_behavior": "Run local and remote diagnostics, report each failing check with its fix, and ask before modifying SSH or client configuration.",
+              "id": "skill-relay-setup",
+              "input_or_trigger": "/agent-relay:relay-setup Diagnose why agent-relay cannot reach sessions on laptop over SSH.",
+              "platform": "claude-code",
+              "prerequisites": [
+                "Provide Python 3.9 or newer and SSH access to any remote computer you want to check."
+              ],
+              "sources": [
+                {
+                  "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                  "locator": "",
+                  "path": "plugins/agent-relay/skills/relay-setup/SKILL.md",
+                  "repo": "swack-tools/agent-relay-ai-plugin"
+                }
+              ],
+              "title": "Try this workflow"
+            }
+          ],
+          "id": "skill:relay-setup",
+          "kind": "skill",
+          "name": "relay-setup",
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/skills/relay-setup/SKILL.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ]
+        }
+      ],
+      "changes": [],
+      "counts": {
+        "hook_actions": 5,
+        "hook_events": 3,
+        "mcp_servers": 1,
+        "mcp_tools": 7,
+        "skills": 5,
+        "standalone_commands": 0
+      },
+      "diagnostics": [],
+      "examples": [
+        {
+          "evidence": "documented",
+          "expected_behavior": "Launch the interactive Relay Map MCP App showing live agents, message arcs, health alerts, and token burn.",
+          "id": "skill-relay-map",
+          "input_or_trigger": "/agent-relay:relay-map Open the Relay Map dashboard to inspect live agents and message traffic.",
+          "platform": "claude-code",
+          "prerequisites": [
+            "Enable the Agent Relay plugin and its bundled relay MCP server."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/skills/relay-map/SKILL.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Open the Relay Map pew-pew dashboard"
+        },
+        {
+          "evidence": "documented",
+          "expected_behavior": "Return the fleet summary and render ui://agent-relay/relay-map.html.",
+          "id": "tool-relay-map",
+          "input_or_trigger": "Show the Relay Map dashboard filtered to waiting agents.",
+          "platform": "claude-code",
+          "prerequisites": [
+            "Connect the relay MCP server."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Open Relay Map from MCP"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Run the session discovery command locally and over SSH, then report live sessions with their state and relay addresses.",
+          "id": "skill-list-sessions",
+          "input_or_trigger": "/agent-relay:list-sessions List active Claude Code, Codex, and Antigravity sessions on this computer and on laptop.",
+          "platform": "claude-code",
+          "prerequisites": [
+            "Install Agent Relay and configure key-based SSH for any remote computer."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/skills/list-sessions/SKILL.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Try this workflow"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Resolve the target address, send the relayed message with a reply address, and wait for the target response or report delivery status.",
+          "id": "skill-message-session",
+          "input_or_trigger": "/agent-relay:message-session Ask the billing Codex session on laptop whether its tests pass and wait for the answer.",
+          "platform": "claude-code",
+          "prerequisites": [
+            "Install Agent Relay on this host and ensure the target session is reachable locally or over SSH."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/skills/message-session/SKILL.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Try this workflow"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Inspect pending mailbox messages, complete safe requests within scope or ask confirmation for risky actions, and reply to the sender.",
+          "id": "skill-handle-relay-message",
+          "input_or_trigger": "/agent-relay:handle-relay-message Check this session's relay inbox and handle any pending requests from peer agents.",
+          "platform": "claude-code",
+          "prerequisites": [
+            "Install Agent Relay in a supported client so this session has a registered mailbox and address."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/skills/handle-relay-message/SKILL.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Try this workflow"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Run local and remote diagnostics, report each failing check with its fix, and ask before modifying SSH or client configuration.",
+          "id": "skill-relay-setup",
+          "input_or_trigger": "/agent-relay:relay-setup Diagnose why agent-relay cannot reach sessions on laptop over SSH.",
+          "platform": "claude-code",
+          "prerequisites": [
+            "Provide Python 3.9 or newer and SSH access to any remote computer you want to check."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/skills/relay-setup/SKILL.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Try this workflow"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Expose the seven model-visible relay tools and the interactive Relay Map dashboard UI resource.",
+          "id": "mcp_server-relay",
+          "input_or_trigger": "Connect the bundled relay MCP server and open the Relay Map dashboard.",
+          "platform": "Supported Claude or Codex client",
+          "prerequisites": [
+            "Enable the Agent Relay plugin and its bundled relay stdio MCP server."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/.mcp.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Example request"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Return active and recent sessions across supported clients with addresses, states, and hosts.",
+          "id": "mcp_tool-relay_sessions",
+          "input_or_trigger": "List live agent sessions running locally and on laptop.",
+          "platform": "Supported Claude or Codex client",
+          "prerequisites": [
+            "Connect the bundled relay MCP server and configure SSH access for remote hosts."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Example request"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Deliver the relayed message to the target session, report the delivery route, and optionally wait for the reply.",
+          "id": "mcp_tool-relay_send",
+          "input_or_trigger": "Send a review request to the billing Codex session on laptop and wait for its reply.",
+          "platform": "Supported Claude or Codex client",
+          "prerequisites": [
+            "Connect the bundled relay MCP server and confirm the target session address."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Example request"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "List queued incoming relay messages and sender addresses for the requested session.",
+          "id": "mcp_tool-relay_inbox",
+          "input_or_trigger": "Inspect pending messages in the local Claude Code session mailbox.",
+          "platform": "Supported Claude or Codex client",
+          "prerequisites": [
+            "Connect the bundled relay MCP server on the host with the target mailbox."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Example request"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Fetch recent assistant turns from the target session locally or over SSH without sending a new prompt.",
+          "id": "mcp_tool-relay_read_reply",
+          "input_or_trigger": "Read the latest assistant reply from the billing Codex session on laptop.",
+          "platform": "Supported Claude or Codex client",
+          "prerequisites": [
+            "Connect the bundled relay MCP server and specify the target session address."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Example request"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Return the resolved recipient list in dry-run preview mode, then deliver the broadcast when confirmed.",
+          "id": "mcp_tool-relay_broadcast",
+          "input_or_trigger": "Preview a broadcast message to all waiting agent sessions before sending it.",
+          "platform": "Supported Claude or Codex client",
+          "prerequisites": [
+            "Connect the bundled relay MCP server."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Example request"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Return flattened conversation turns or raw JSONL tail lines from the session collector transcript path.",
+          "id": "mcp_tool-relay_transcript",
+          "input_or_trigger": "Read the recorded transcript for a live agent session.",
+          "platform": "Supported Claude or Codex client",
+          "prerequisites": [
+            "Connect the bundled relay MCP server."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "api/agent-relay/tools.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Example request"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Register the session in the local relay registry and announce its relay address in session context.",
+          "id": "hook-SessionStart-0-0",
+          "input_or_trigger": "A new Claude Code or Codex session starts with Agent Relay enabled.",
+          "platform": "Supported Claude or Codex client",
+          "prerequisites": [
+            "Enable Agent Relay lifecycle hooks in Claude Code or Codex."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/hooks/hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Example trigger"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Start the asynchronous mailbox watcher so incoming relay messages can wake an idle Claude Code session.",
+          "id": "hook-SessionStart-0-1",
+          "input_or_trigger": "A Claude Code session finishes startup initialization and opens its relay mailbox.",
+          "platform": "claude-code",
+          "prerequisites": [
+            "Enable Agent Relay lifecycle hooks in Claude Code."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/hooks/hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Example trigger"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Mark the session busy and deliver pending relayed mailbox messages into the turn context.",
+          "id": "hook-UserPromptSubmit-0-0",
+          "input_or_trigger": "A user submits a prompt in a Claude Code or Codex session with queued mailbox messages.",
+          "platform": "Supported Claude or Codex client",
+          "prerequisites": [
+            "Enable Agent Relay lifecycle hooks in Claude Code or Codex."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/hooks/hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Example trigger"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Update session registration state to idle so peers can see the session is ready for new messages.",
+          "id": "hook-Stop-0-0",
+          "input_or_trigger": "A Claude Code or Codex session completes a turn.",
+          "platform": "Supported Claude or Codex client",
+          "prerequisites": [
+            "Enable Agent Relay lifecycle hooks in Claude Code or Codex."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/hooks/hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Example trigger"
+        },
+        {
+          "evidence": "reviewed_illustration",
+          "expected_behavior": "Restart the asynchronous mailbox watcher to wake the idle Claude Code session when a new message arrives.",
+          "id": "hook-Stop-0-1",
+          "input_or_trigger": "A Claude Code session becomes idle after finishing a turn.",
+          "platform": "claude-code",
+          "prerequisites": [
+            "Enable Agent Relay lifecycle hooks in Claude Code."
+          ],
+          "sources": [
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "plugins/agent-relay/hooks/hooks.json",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            },
+            {
+              "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+              "locator": "",
+              "path": "docs/reference.md",
+              "repo": "swack-tools/agent-relay-ai-plugin"
+            }
+          ],
+          "title": "Example trigger"
+        }
+      ],
+      "homepage": "https://relay.ai.swacktech.com/",
+      "id": "agent-relay",
+      "name": "Agent Relay",
+      "overview": [
+        {
+          "format": "markdown",
+          "links": {},
+          "source": {
+            "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+            "locator": "",
+            "path": "docs/index.md",
+            "repo": "swack-tools/agent-relay-ai-plugin"
+          },
+          "text": "Cross-client agent messaging and live Relay Map observability for Antigravity, Claude Code, Codex, opencode, and pi, on one computer or across computers over `ssh`. Read the [documentation site](https://relay.ai.swacktech.com/) for the Relay Map visual tour, install walkthrough, and tool reference."
+        }
+      ],
+      "pending_releases": [],
+      "release": null,
+      "repo": "swack-tools/agent-relay-ai-plugin",
+      "source_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_version": "1.1.0",
+      "summary": "Let Claude Code, Codex, Antigravity, opencode and pi sessions message each other on one computer or over ssh, with the live Relay Map MCP dashboard.",
+      "usage": [
+        {
+          "blocks": [
+            {
+              "format": "markdown",
+              "source": {
+                "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                "locator": "",
+                "path": "docs/usage.md",
+                "repo": "swack-tools/agent-relay-ai-plugin"
+              },
+              "text": "- **Antigravity**: Install with `agy plugin install https://github.com/swack-tools/agent-relay-ai-plugin`. Open **Agent Relay** from the left sidebar under **Plugins**, **Relay Map** from the side pane `+` menu, or invoke `/list-sessions`, `/message-session`, `/relay-map`, `/handle-relay-message`, and `/relay-setup`.\n- **Claude Code**: Install from `swack-tools/agent-relay-ai-plugin` and invoke `/agent-relay:relay-map`, `/agent-relay:list-sessions`, `/agent-relay:message-session`, or `/agent-relay:handle-relay-message`.\n- **Codex**: Install from `swack-tools/agent-relay-ai-plugin`, trust hooks (`t`), and invoke `$relay-map`, `$list-sessions`, `$message-session`, or `$relay-setup`.\n- **opencode**: Add with `opencode plugin add 'github:swack-tools/agent-relay-ai-plugin#main::path:plugins/agent-relay'`.\n- **pi**: Install with `pi install git:github.com/swack-tools/agent-relay-ai-plugin`.\n\nSee the [installation and multi-host SSH guide](https://relay.ai.swacktech.com/install.html) for full setup instructions."
+            }
+          ],
+          "notes": "Install with agy plugin install https://github.com/swack-tools/agent-relay-ai-plugin and open Agent Relay from the Plugins sidebar.",
+          "platform": "antigravity",
+          "status": "documented"
+        },
+        {
+          "blocks": [
+            {
+              "format": "markdown",
+              "source": {
+                "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                "locator": "",
+                "path": "docs/usage.md",
+                "repo": "swack-tools/agent-relay-ai-plugin"
+              },
+              "text": "- **Antigravity**: Install with `agy plugin install https://github.com/swack-tools/agent-relay-ai-plugin`. Open **Agent Relay** from the left sidebar under **Plugins**, **Relay Map** from the side pane `+` menu, or invoke `/list-sessions`, `/message-session`, `/relay-map`, `/handle-relay-message`, and `/relay-setup`.\n- **Claude Code**: Install from `swack-tools/agent-relay-ai-plugin` and invoke `/agent-relay:relay-map`, `/agent-relay:list-sessions`, `/agent-relay:message-session`, or `/agent-relay:handle-relay-message`.\n- **Codex**: Install from `swack-tools/agent-relay-ai-plugin`, trust hooks (`t`), and invoke `$relay-map`, `$list-sessions`, `$message-session`, or `$relay-setup`.\n- **opencode**: Add with `opencode plugin add 'github:swack-tools/agent-relay-ai-plugin#main::path:plugins/agent-relay'`.\n- **pi**: Install with `pi install git:github.com/swack-tools/agent-relay-ai-plugin`.\n\nSee the [installation and multi-host SSH guide](https://relay.ai.swacktech.com/install.html) for full setup instructions."
+            }
+          ],
+          "notes": "Install from swack-tools/agent-relay-ai-plugin and invoke /agent-relay:relay-map or /agent-relay:message-session.",
+          "platform": "claude-code",
+          "status": "documented"
+        },
+        {
+          "blocks": [
+            {
+              "format": "markdown",
+              "source": {
+                "commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+                "locator": "",
+                "path": "docs/usage.md",
+                "repo": "swack-tools/agent-relay-ai-plugin"
+              },
+              "text": "- **Antigravity**: Install with `agy plugin install https://github.com/swack-tools/agent-relay-ai-plugin`. Open **Agent Relay** from the left sidebar under **Plugins**, **Relay Map** from the side pane `+` menu, or invoke `/list-sessions`, `/message-session`, `/relay-map`, `/handle-relay-message`, and `/relay-setup`.\n- **Claude Code**: Install from `swack-tools/agent-relay-ai-plugin` and invoke `/agent-relay:relay-map`, `/agent-relay:list-sessions`, `/agent-relay:message-session`, or `/agent-relay:handle-relay-message`.\n- **Codex**: Install from `swack-tools/agent-relay-ai-plugin`, trust hooks (`t`), and invoke `$relay-map`, `$list-sessions`, `$message-session`, or `$relay-setup`.\n- **opencode**: Add with `opencode plugin add 'github:swack-tools/agent-relay-ai-plugin#main::path:plugins/agent-relay'`.\n- **pi**: Install with `pi install git:github.com/swack-tools/agent-relay-ai-plugin`.\n\nSee the [installation and multi-host SSH guide](https://relay.ai.swacktech.com/install.html) for full setup instructions."
+            }
+          ],
+          "notes": "Install from swack-tools/agent-relay-ai-plugin and invoke $relay-map or $message-session.",
+          "platform": "codex",
+          "status": "documented"
         }
       ]
     }

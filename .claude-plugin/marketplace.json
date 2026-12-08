@@ -5,7 +5,7 @@
     "url": "https://github.com/swack-tools"
   },
   "metadata": {
-    "version": "1.5.1",
+    "version": "1.6.0",
     "description": "Claude, Codex, and Antigravity plugins from Swack Tools."
   },
   "plugins": [
@@ -51,6 +51,17 @@
         "ref": "main"
       },
       "description": "Zero-waste Google Colab orchestration with GPU cascade provisioning, Drive staging, detached jobs, and Compute Unit leak hooks.",
+      "category": "productivity"
+    },
+    {
+      "name": "agent-relay",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/swack-tools/agent-relay-ai-plugin.git",
+        "path": "plugins/agent-relay",
+        "ref": "main"
+      },
+      "description": "Let Claude Code, Codex, Antigravity, opencode, and pi sessions message each other on one computer or over SSH, with the live Relay Map MCP dashboard.",
       "category": "productivity"
     }
   ]

@@ -106,7 +106,7 @@ def literal_tools(snapshot,path):
 
 
 def inventory_plugin(config,snapshot):
-    found={}; diagnostics=[]; hook_identities={}; server_identities={}
+    found={}; diagnostics=[]; hook_identities={}; hook_paths={}; server_identities={}
     def add(cap,key=None):
         key=key or cap.id
         if key in found:
@@ -147,8 +147,10 @@ def inventory_plugin(config,snapshot):
                         id=f'hook:{event}:{i}:{j}'
                         identity=json.dumps({'action':action,'group':{k:v for k,v in group.items() if k!='hooks'}},sort_keys=True)
                         if id in hook_identities and hook_identities[id]!=identity:
-                            raise CatalogError(f'Conflicting hook handlers: {id}')
-                        hook_identities[id]=identity
+                            if inline is not None or hook_paths.get(id) is None or PurePosixPath(path).name==PurePosixPath(hook_paths[id]).name:
+                                raise CatalogError(f'Conflicting hook handlers: {id}')
+                        hook_identities.setdefault(id,identity)
+                        if inline is None: hook_paths.setdefault(id,path)
                         add(Capability(id,'hook',event,None,[snapshot.source(path,pointer)],[client],details))
         servers={}; client_identities={}
         for path,inline in paths['mcpServers']:

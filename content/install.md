@@ -6,7 +6,7 @@ Open **Customize → Plugins → Add → Add marketplace → Add from GitHub**, 
 swack-tools/ai-plugin-marketplace
 ```
 
-Install **Vale**, **Trakt MCP**, **Token Max**, or **Colab Pilot**. Claude.ai uses the same account-level plugin manager when marketplace plugins are available to your plan/organization. Organization admins may need to approve plugins or connectors.
+Install **Vale**, **Trakt MCP**, **Token Max**, **Colab Pilot**, or **Agent Relay**. Claude.ai uses the same account-level plugin manager when marketplace plugins are available to your plan/organization. Organization admins may need to approve plugins or connectors.
 
 ## Install with the Claude command-line tool
 
@@ -16,6 +16,7 @@ claude plugin install vale@swack-tools-community
 claude plugin install trakt-mcp@swack-tools-community
 claude plugin install token-max@swack-tools-community
 claude plugin install colab-pilot@swack-tools-community
+claude plugin install agent-relay@swack-tools-community
 ```
 
 Install only the plugins you want. Start a new session after installing. For a project installation, add `--scope project` to the plugin install command.
@@ -35,16 +36,18 @@ codex plugin add vale@swack-tools-community
 codex plugin add trakt-mcp@swack-tools-community
 codex plugin add token-max@swack-tools-community
 codex plugin add colab-pilot@swack-tools-community
+codex plugin add agent-relay@swack-tools-community
 ```
 
 Restart or start a new Codex chat after installation. Codex Desktop and command-line tool use the same marketplace catalog.
 
 ## Antigravity installation
 
-Install **Colab Pilot** directly in Antigravity:
+Install **Colab Pilot** or **Agent Relay** directly in Antigravity:
 
 ```sh
 agy plugin install https://github.com/swack-tools/colab-pilot-ai-plugin
+agy plugin install https://github.com/swack-tools/agent-relay-ai-plugin
 ```
 
 ## Upload a plugin archive
@@ -72,7 +75,7 @@ codex plugin add vale@swack-tools-community
 codex plugin remove vale@swack-tools-community
 ```
 
-Replace `vale` with `trakt-mcp`, `token-max`, or `colab-pilot` as needed. Review each plugin repository for its permissions and connection requirements.
+Replace `vale` with `trakt-mcp`, `token-max`, `colab-pilot`, or `agent-relay` as needed. Review each plugin repository for its permissions and connection requirements.
 
 
 ## Import a marketplace in an eligible workspace

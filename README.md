@@ -1,6 +1,6 @@
 # Plugin marketplace
 
-A shared marketplace for Vale, Trakt MCP, Token Max, and Colab Pilot plugins
+A shared marketplace for Vale, Trakt MCP, Token Max, Colab Pilot, and Agent Relay plugins
 for Claude, Codex, and Antigravity. Add `swack-tools/ai-plugin-marketplace` in
 your client's marketplace settings, then install the plugins you want.
 

@@ -754,5 +754,423 @@
         "plugins/token-max/skills/token-audit/SKILL.md": "2a2840ad6056e06a90f2fb5805d754dff42c01ec36aeb07633470f4bcc0e5253"
       }
     }
+  ],
+  "agent-relay": [
+    {
+      "id": "skill-list-sessions",
+      "capability_refs": [
+        "skill:list-sessions"
+      ],
+      "title": "Try this workflow",
+      "input_or_trigger": "/agent-relay:list-sessions List active Claude Code, Codex, and Antigravity sessions on this computer and on laptop.",
+      "platform": "claude-code",
+      "prerequisites": [
+        "Install Agent Relay and configure key-based SSH for any remote computer."
+      ],
+      "expected_behavior": "Run the session discovery command locally and over SSH, then report live sessions with their state and relay addresses.",
+      "sources": [
+        {
+          "path": "plugins/agent-relay/skills/list-sessions/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "plugins/agent-relay/skills/list-sessions/SKILL.md": "777bfbeba4bbe4fdb63ce22196eaf77819fab47f1cdc1a4e73a1eecab5f8376a"
+      }
+    },
+    {
+      "id": "skill-message-session",
+      "capability_refs": [
+        "skill:message-session"
+      ],
+      "title": "Try this workflow",
+      "input_or_trigger": "/agent-relay:message-session Ask the billing Codex session on laptop whether its tests pass and wait for the answer.",
+      "platform": "claude-code",
+      "prerequisites": [
+        "Install Agent Relay on this host and ensure the target session is reachable locally or over SSH."
+      ],
+      "expected_behavior": "Resolve the target address, send the relayed message with a reply address, and wait for the target response or report delivery status.",
+      "sources": [
+        {
+          "path": "plugins/agent-relay/skills/message-session/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "plugins/agent-relay/skills/message-session/SKILL.md": "0e587e6dbd52e4c9ff168a1cc1a9634e8a10d06119412e36c58a680bf60f7027"
+      }
+    },
+    {
+      "id": "skill-handle-relay-message",
+      "capability_refs": [
+        "skill:handle-relay-message"
+      ],
+      "title": "Try this workflow",
+      "input_or_trigger": "/agent-relay:handle-relay-message Check this session's relay inbox and handle any pending requests from peer agents.",
+      "platform": "claude-code",
+      "prerequisites": [
+        "Install Agent Relay in a supported client so this session has a registered mailbox and address."
+      ],
+      "expected_behavior": "Inspect pending mailbox messages, complete safe requests within scope or ask confirmation for risky actions, and reply to the sender.",
+      "sources": [
+        {
+          "path": "plugins/agent-relay/skills/handle-relay-message/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "plugins/agent-relay/skills/handle-relay-message/SKILL.md": "81948fcca7b1e445417571fa0cc740c298e397ba13c93676a8e6b99534f13519"
+      }
+    },
+    {
+      "id": "skill-relay-setup",
+      "capability_refs": [
+        "skill:relay-setup"
+      ],
+      "title": "Try this workflow",
+      "input_or_trigger": "/agent-relay:relay-setup Diagnose why agent-relay cannot reach sessions on laptop over SSH.",
+      "platform": "claude-code",
+      "prerequisites": [
+        "Provide Python 3.9 or newer and SSH access to any remote computer you want to check."
+      ],
+      "expected_behavior": "Run local and remote diagnostics, report each failing check with its fix, and ask before modifying SSH or client configuration.",
+      "sources": [
+        {
+          "path": "plugins/agent-relay/skills/relay-setup/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "plugins/agent-relay/skills/relay-setup/SKILL.md": "b2ad319be338e3425b1cf5184b9c18c3c5725b1ce93a00c9e7bdf06b02fe2f7d"
+      }
+    },
+    {
+      "id": "mcp_server-relay",
+      "capability_refs": [
+        "mcp_server:relay"
+      ],
+      "title": "Example request",
+      "input_or_trigger": "Connect the bundled relay MCP server and open the Relay Map dashboard.",
+      "platform": "Supported Claude or Codex client",
+      "prerequisites": [
+        "Enable the Agent Relay plugin and its bundled relay stdio MCP server."
+      ],
+      "expected_behavior": "Expose the seven model-visible relay tools and the interactive Relay Map dashboard UI resource.",
+      "sources": [
+        {
+          "path": "docs/reference.md"
+        },
+        {
+          "path": "plugins/agent-relay/.mcp.json"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c",
+        "plugins/agent-relay/.mcp.json": "e96889e8ad9165700b13a04d3bdd1d5943d58f4a60be9c0b2f4d065a043b7105"
+      }
+    },
+    {
+      "id": "mcp_tool-relay_sessions",
+      "capability_refs": [
+        "mcp_tool:relay_sessions"
+      ],
+      "title": "Example request",
+      "input_or_trigger": "List live agent sessions running locally and on laptop.",
+      "platform": "Supported Claude or Codex client",
+      "prerequisites": [
+        "Connect the bundled relay MCP server and configure SSH access for remote hosts."
+      ],
+      "expected_behavior": "Return active and recent sessions across supported clients with addresses, states, and hosts.",
+      "sources": [
+        {
+          "path": "docs/reference.md"
+        },
+        {
+          "path": "api/agent-relay/tools.json"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c",
+        "api/agent-relay/tools.json": "3240fde1569e9f71684107ccf9d099356f8beb4e4170dfda19f39193bf3c2351"
+      }
+    },
+    {
+      "id": "mcp_tool-relay_send",
+      "capability_refs": [
+        "mcp_tool:relay_send"
+      ],
+      "title": "Example request",
+      "input_or_trigger": "Send a review request to the billing Codex session on laptop and wait for its reply.",
+      "platform": "Supported Claude or Codex client",
+      "prerequisites": [
+        "Connect the bundled relay MCP server and confirm the target session address."
+      ],
+      "expected_behavior": "Deliver the relayed message to the target session, report the delivery route, and optionally wait for the reply.",
+      "sources": [
+        {
+          "path": "docs/reference.md"
+        },
+        {
+          "path": "api/agent-relay/tools.json"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c",
+        "api/agent-relay/tools.json": "3240fde1569e9f71684107ccf9d099356f8beb4e4170dfda19f39193bf3c2351"
+      }
+    },
+    {
+      "id": "mcp_tool-relay_inbox",
+      "capability_refs": [
+        "mcp_tool:relay_inbox"
+      ],
+      "title": "Example request",
+      "input_or_trigger": "Inspect pending messages in the local Claude Code session mailbox.",
+      "platform": "Supported Claude or Codex client",
+      "prerequisites": [
+        "Connect the bundled relay MCP server on the host with the target mailbox."
+      ],
+      "expected_behavior": "List queued incoming relay messages and sender addresses for the requested session.",
+      "sources": [
+        {
+          "path": "docs/reference.md"
+        },
+        {
+          "path": "api/agent-relay/tools.json"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c",
+        "api/agent-relay/tools.json": "3240fde1569e9f71684107ccf9d099356f8beb4e4170dfda19f39193bf3c2351"
+      }
+    },
+    {
+      "id": "mcp_tool-relay_read_reply",
+      "capability_refs": [
+        "mcp_tool:relay_read_reply"
+      ],
+      "title": "Example request",
+      "input_or_trigger": "Read the latest assistant reply from the billing Codex session on laptop.",
+      "platform": "Supported Claude or Codex client",
+      "prerequisites": [
+        "Connect the bundled relay MCP server and specify the target session address."
+      ],
+      "expected_behavior": "Fetch recent assistant turns from the target session locally or over SSH without sending a new prompt.",
+      "sources": [
+        {
+          "path": "docs/reference.md"
+        },
+        {
+          "path": "api/agent-relay/tools.json"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c",
+        "api/agent-relay/tools.json": "3240fde1569e9f71684107ccf9d099356f8beb4e4170dfda19f39193bf3c2351"
+      }
+    },
+    {
+      "id": "mcp_tool-relay_broadcast",
+      "capability_refs": [
+        "mcp_tool:relay_broadcast"
+      ],
+      "title": "Example request",
+      "input_or_trigger": "Preview a broadcast message to all waiting agent sessions before sending it.",
+      "platform": "Supported Claude or Codex client",
+      "prerequisites": [
+        "Connect the bundled relay MCP server."
+      ],
+      "expected_behavior": "Return the resolved recipient list in dry-run preview mode, then deliver the broadcast when confirmed.",
+      "sources": [
+        {
+          "path": "docs/reference.md"
+        },
+        {
+          "path": "api/agent-relay/tools.json"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c",
+        "api/agent-relay/tools.json": "3240fde1569e9f71684107ccf9d099356f8beb4e4170dfda19f39193bf3c2351"
+      }
+    },
+    {
+      "id": "mcp_tool-relay_transcript",
+      "capability_refs": [
+        "mcp_tool:relay_transcript"
+      ],
+      "title": "Example request",
+      "input_or_trigger": "Read the recorded transcript for a live agent session.",
+      "platform": "Supported Claude or Codex client",
+      "prerequisites": [
+        "Connect the bundled relay MCP server."
+      ],
+      "expected_behavior": "Return flattened conversation turns or raw JSONL tail lines from the session collector transcript path.",
+      "sources": [
+        {
+          "path": "docs/reference.md"
+        },
+        {
+          "path": "api/agent-relay/tools.json"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c",
+        "api/agent-relay/tools.json": "3240fde1569e9f71684107ccf9d099356f8beb4e4170dfda19f39193bf3c2351"
+      }
+    },
+    {
+      "id": "hook-SessionStart-0-0",
+      "capability_refs": [
+        "hook:SessionStart:0:0"
+      ],
+      "title": "Example trigger",
+      "input_or_trigger": "A new Claude Code or Codex session starts with Agent Relay enabled.",
+      "platform": "Supported Claude or Codex client",
+      "prerequisites": [
+        "Enable Agent Relay lifecycle hooks in Claude Code or Codex."
+      ],
+      "expected_behavior": "Register the session in the local relay registry and announce its relay address in session context.",
+      "sources": [
+        {
+          "path": "plugins/agent-relay/hooks/hooks.json"
+        },
+        {
+          "path": "docs/reference.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "plugins/agent-relay/hooks/hooks.json": "e2322ac04b5371d83219c8d4a133337dfe116015338e1a76d64c1e407de39db3",
+        "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c"
+      }
+    },
+    {
+      "id": "hook-SessionStart-0-1",
+      "capability_refs": [
+        "hook:SessionStart:0:1"
+      ],
+      "title": "Example trigger",
+      "input_or_trigger": "A Claude Code session finishes startup initialization and opens its relay mailbox.",
+      "platform": "claude-code",
+      "prerequisites": [
+        "Enable Agent Relay lifecycle hooks in Claude Code."
+      ],
+      "expected_behavior": "Start the asynchronous mailbox watcher so incoming relay messages can wake an idle Claude Code session.",
+      "sources": [
+        {
+          "path": "plugins/agent-relay/hooks/hooks.json"
+        },
+        {
+          "path": "docs/reference.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "plugins/agent-relay/hooks/hooks.json": "e2322ac04b5371d83219c8d4a133337dfe116015338e1a76d64c1e407de39db3",
+        "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c"
+      }
+    },
+    {
+      "id": "hook-UserPromptSubmit-0-0",
+      "capability_refs": [
+        "hook:UserPromptSubmit:0:0"
+      ],
+      "title": "Example trigger",
+      "input_or_trigger": "A user submits a prompt in a Claude Code or Codex session with queued mailbox messages.",
+      "platform": "Supported Claude or Codex client",
+      "prerequisites": [
+        "Enable Agent Relay lifecycle hooks in Claude Code or Codex."
+      ],
+      "expected_behavior": "Mark the session busy and deliver pending relayed mailbox messages into the turn context.",
+      "sources": [
+        {
+          "path": "plugins/agent-relay/hooks/hooks.json"
+        },
+        {
+          "path": "docs/reference.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "plugins/agent-relay/hooks/hooks.json": "e2322ac04b5371d83219c8d4a133337dfe116015338e1a76d64c1e407de39db3",
+        "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c"
+      }
+    },
+    {
+      "id": "hook-Stop-0-0",
+      "capability_refs": [
+        "hook:Stop:0:0"
+      ],
+      "title": "Example trigger",
+      "input_or_trigger": "A Claude Code or Codex session completes a turn.",
+      "platform": "Supported Claude or Codex client",
+      "prerequisites": [
+        "Enable Agent Relay lifecycle hooks in Claude Code or Codex."
+      ],
+      "expected_behavior": "Update session registration state to idle so peers can see the session is ready for new messages.",
+      "sources": [
+        {
+          "path": "plugins/agent-relay/hooks/hooks.json"
+        },
+        {
+          "path": "docs/reference.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "plugins/agent-relay/hooks/hooks.json": "e2322ac04b5371d83219c8d4a133337dfe116015338e1a76d64c1e407de39db3",
+        "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c"
+      }
+    },
+    {
+      "id": "hook-Stop-0-1",
+      "capability_refs": [
+        "hook:Stop:0:1"
+      ],
+      "title": "Example trigger",
+      "input_or_trigger": "A Claude Code session becomes idle after finishing a turn.",
+      "platform": "claude-code",
+      "prerequisites": [
+        "Enable Agent Relay lifecycle hooks in Claude Code."
+      ],
+      "expected_behavior": "Restart the asynchronous mailbox watcher to wake the idle Claude Code session when a new message arrives.",
+      "sources": [
+        {
+          "path": "plugins/agent-relay/hooks/hooks.json"
+        },
+        {
+          "path": "docs/reference.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "b02a42c9e665fbdef46ea33a084b921bf549d868",
+      "source_digests": {
+        "plugins/agent-relay/hooks/hooks.json": "e2322ac04b5371d83219c8d4a133337dfe116015338e1a76d64c1e407de39db3",
+        "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c"
+      }
+    }
   ]
 }

@@ -120,6 +120,36 @@
         "checksums": "SHA256SUMS"
       },
       "tool_manifest": "api/colab-pilot/tools.json"
+    },
+    {
+      "id": "agent-relay",
+      "name": "Agent Relay",
+      "repo": "swack-tools/agent-relay-ai-plugin",
+      "ref": "main",
+      "plugin_root": "plugins/agent-relay",
+      "homepage": "https://relay.ai.swacktech.com/",
+      "accent": "#1f3a5f",
+      "documents": {
+        "overview": {
+          "path": "docs/index.md",
+          "format": "markdown",
+          "mode": "lead"
+        },
+        "usage": {
+          "path": "docs/usage.md",
+          "format": "markdown",
+          "mode": "section",
+          "heading_path": [
+            "Client usage"
+          ]
+        }
+      },
+      "release_assets": {
+        "claude": "agent-relay-claude.zip",
+        "codex": "agent-relay-codex.zip",
+        "checksums": "SHA256SUMS"
+      },
+      "tool_manifest": "api/agent-relay/tools.json"
     }
   ]
 }

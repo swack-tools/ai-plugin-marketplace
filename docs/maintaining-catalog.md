@@ -50,12 +50,13 @@ and takes priority over the literal declarations in `tool_source`. Native files 
 Codex mirrors are deduplicated; tools remain separate from their server.
 
 `catalog-info.json` in an upstream repository can provide overview selectors,
-client guidance, structured examples, and hook descriptions. All four plugins
+client guidance, structured examples, and hook descriptions. All five plugins
 provide this file. Vale supplies separate Claude Code and Codex skill examples,
 requirements, host restrictions, and descriptions for each hook action. Trakt
 supplies examples and client guidance. Token Max supplies four audit examples.
 Colab Pilot supplies examples, platform notes, MCP server metadata, and hook
-descriptions. Native manifests still define capability counts.
+descriptions. Agent Relay supplies examples, platform notes, and MCP server
+metadata. Native manifests still define capability counts.
 
 The renderer preserves documented client invocations, including namespaced
 Codex mentions such as `$vale:check-prose`. Skill-based Claude slash commands
@@ -133,8 +134,9 @@ Before merging the plugin notification changes:
    Select only `swack-tools/ai-plugin-marketplace` and grant repository
    **Actions: write** permission. Complete organization approval if required.
 3. Store it as the Actions secret `MARKETPLACE_DISPATCH_TOKEN` in each of
-   `vale-ai-plugin`, `trakt-ai-plugin`, and `token-max-ai-plugin`. An organization
-   secret restricted to those three repositories also works. Keep the value
+   `vale-ai-plugin`, `trakt-ai-plugin`, `token-max-ai-plugin`,
+   `colab-pilot-ai-plugin`, and `agent-relay-ai-plugin`. An organization
+   secret restricted to those repositories also works. Keep the value
    out of source files and logs, and renew it before expiration.
 4. Merge the plugin notification changes before creating the next release tags.
 

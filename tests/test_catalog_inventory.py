@@ -71,6 +71,19 @@ class InventoryTests(unittest.TestCase):
         with self.assertRaisesRegex(CatalogError,'Conflicting hook handlers'):
             inventory_plugin(self.config,sample(files))
 
+    def test_distinct_client_hook_files_merge_when_metadata_matches(self):
+        from scripts.catalog.inventory import inventory_plugin, capability_counts
+        files={
+            'plugins/vale/.claude-plugin/plugin.json':json.dumps({'name':'vale','hooks':'./hooks/hooks.json'}),
+            'plugins/vale/.codex-plugin/plugin.json':json.dumps({'name':'vale','hooks':'./hooks/codex-hooks.json'}),
+            'plugins/vale/hooks/hooks.json':json.dumps({'hooks':{'Stop':[{'hooks':[{'type':'command','command':'echo claude','timeout':8}]}]}}),
+            'plugins/vale/hooks/codex-hooks.json':json.dumps({'hooks':{'Stop':[{'hooks':[{'type':'command','command':'echo codex','timeout':8}]}]}}),
+        }
+        caps,_=inventory_plugin(self.config,sample(files))
+        self.assertEqual(capability_counts(caps)['hook_actions'],1)
+        self.assertEqual(caps[0].clients,['claude','codex'])
+        self.assertEqual([s.path for s in caps[0].sources],['plugins/vale/hooks/hooks.json','plugins/vale/hooks/codex-hooks.json'])
+
     def test_explicit_empty_component_targets_are_rejected(self):
         from scripts.catalog.inventory import inventory_plugin
         for path in ['./README.md','./extra']:
