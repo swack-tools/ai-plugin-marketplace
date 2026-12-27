@@ -15,7 +15,7 @@ on:
         required: false
         type: string
   schedule:
-    - cron: '17 6 * * *'
+    - cron: '47 */6 * * *'
 
 permissions:
   contents: read
@@ -56,7 +56,7 @@ jobs:
           tag = os.environ['PLUGIN_TAG']
           allowed = {p['repo'] for p in json.loads(Path('catalog/projects.json').read_text())['projects']}
           if repository or tag:
-              if repository not in allowed or not re.fullmatch(r'v[0-9]+\.[0-9]+\.[0-9]+(?:[-+][0-9A-Za-z.-]+)?', tag):
+              if repository not in allowed or not re.fullmatch(r'(?:v[0-9]+\.[0-9]+\.[0-9]+(?:[-+][0-9A-Za-z.-]+)?|0\.0\.0-nightly\.[0-9]{8}\.[0-9]+\.[0-9]+)', tag):
                   raise SystemExit('Expected a configured plugin repository and a version tag.')
               message = f'Release refresh requested by `{repository}` for `{tag}`.\n'
           else:

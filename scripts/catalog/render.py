@@ -54,6 +54,12 @@ def render_content(block,context=None):
             a['href']=block['links'][href];continue
         if ref and href.startswith(f'https://github.com/{ref["repo"]}/blob/'):
             raise CatalogError('Imported source link was not validated')
+        if not parts.scheme and not ref and block.get('release_url') and not href.startswith('//') and '\\' not in href:
+            href=urljoin(block['release_url'],href);a['href']=href;parts=urlsplit(href)
+        # Release notes have no source snapshot for mutable repository links.
+        # Keep their text and release link, without presenting a branch as evidence.
+        if parts.hostname=='github.com' and re.match(r'^/[^/]+/[^/]+/(?:blob|tree)/',parts.path) and not re.match(r'^/[^/]+/[^/]+/(?:blob|tree)/[0-9a-f]{40}(?:/|$)',parts.path):
+            a.unwrap();continue
         if parts.scheme:
             if parts.scheme not in ('https','http') or parts.username or parts.password: a.unwrap()
             continue

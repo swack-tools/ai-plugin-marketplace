@@ -41,7 +41,7 @@ def main():
             caps,diagnostics=inventory_plugin(config,snapshot)
             record=enrich_plugin(config,snapshot,caps,release)
             from catalog.releases import pending_releases
-            record.pending_releases=pending_releases(snapshot.release_candidates,config.release_assets)
+            record.pending_releases=pending_releases(snapshot.release_candidates,config.release_assets,config.id=='aio-crw-nightly')
             record.diagnostics.extend(diagnostics)
             records.append(record);snapshots.append(snapshot);releases[config.id]=release
         commit=subprocess.run(['git','rev-parse','HEAD'],capture_output=True,text=True,check=True).stdout.strip()

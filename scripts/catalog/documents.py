@@ -140,7 +140,8 @@ def recent_changes(snapshot,candidates,limit=3):
             end=heads[i+1][0] if i+1<len(heads) else len(lines)
             sections.append({'title':title,'format':'markdown','text':'\n'.join(lines[start+1:end]).strip(),'source':asdict(snapshot.source(path))})
         if sections: return sections[:limit]
-    stable=sorted((r for r in candidates if not r['draft'] and not r['prerelease']),key=lambda r:r['published_at'],reverse=True)
+    from .releases import channel_matches
+    stable=sorted((r for r in candidates if channel_matches(r,snapshot.project_id=='aio-crw-nightly')),key=lambda r:r['published_at'],reverse=True)
     return [{'title':r['tag_name'],'format':'markdown','text':r.get('body') or 'No release notes were provided.','release_url':r['html_url']} for r in stable[:limit]]
 
 
