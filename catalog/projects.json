@@ -150,6 +150,66 @@
         "checksums": "SHA256SUMS"
       },
       "tool_manifest": "api/agent-relay/tools.json"
+    },
+    {
+      "id": "aio-crw",
+      "name": "AIO CRW",
+      "repo": "swack-tools/crw-build-aio-mcp",
+      "ref": "plugins-stable",
+      "plugin_root": "plugins/aio-crw",
+      "homepage": "https://swack-tools.github.io/crw-build-aio-mcp/",
+      "accent": "#086b68",
+      "documents": {
+        "overview": {
+          "path": "plugins/aio-crw/README.md",
+          "format": "markdown",
+          "mode": "lead"
+        },
+        "usage": {
+          "path": "plugins/aio-crw/README.md",
+          "format": "markdown",
+          "mode": "section",
+          "heading_path": [
+            "Try it"
+          ]
+        }
+      },
+      "release_assets": {
+        "claude": "aio-crw-claude.zip",
+        "codex": "aio-crw-codex.zip",
+        "antigravity": "aio-crw-antigravity.zip",
+        "checksums": "SHA256SUMS"
+      }
+    },
+    {
+      "id": "aio-crw-nightly",
+      "name": "AIO CRW - Nightly",
+      "repo": "swack-tools/crw-build-aio-mcp",
+      "ref": "plugins-nightly",
+      "plugin_root": "plugins/aio-crw-nightly",
+      "homepage": "https://swack-tools.github.io/crw-build-aio-mcp/",
+      "accent": "#086b68",
+      "documents": {
+        "overview": {
+          "path": "plugins/aio-crw-nightly/README.md",
+          "format": "markdown",
+          "mode": "lead"
+        },
+        "usage": {
+          "path": "plugins/aio-crw-nightly/README.md",
+          "format": "markdown",
+          "mode": "section",
+          "heading_path": [
+            "Try it"
+          ]
+        }
+      },
+      "release_assets": {
+        "claude": "aio-crw-nightly-claude.zip",
+        "codex": "aio-crw-nightly-codex.zip",
+        "antigravity": "aio-crw-nightly-antigravity.zip",
+        "checksums": "SHA256SUMS"
+      }
     }
   ]
 }

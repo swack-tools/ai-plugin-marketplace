@@ -15,6 +15,15 @@ def package(path, version='1.0.0', name='vale', extra=None):
     return out.getvalue()
 
 class ReleaseTests(unittest.TestCase):
+    def test_channel_selection(self):
+        from scripts.catalog.releases import channel_matches
+        release=dict(draft=False,prerelease=True,tag_name='0.0.0-nightly.20261227.123.1')
+        self.assertTrue(channel_matches(release, True))
+        self.assertFalse(channel_matches(release))
+        self.assertFalse(channel_matches(dict(release,draft=True), True))
+        self.assertFalse(channel_matches(dict(release,tag_name='v1.0.0-beta'), True))
+        self.assertFalse(channel_matches(dict(release,prerelease=False), True))
+
     def test_accepts_portable_and_legacy_codex_archives(self):
         from scripts.catalog.releases import verify_package
         for path in ['plugin.json','.codex-plugin/plugin.json']:

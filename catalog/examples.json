@@ -1172,5 +1172,699 @@
         "docs/reference.md": "0d59687cd5015ac02e8adf7347d27d14832eb767ad28d5d9417889c25832e73c"
       }
     }
+  ],
+  "aio-crw": [
+    {
+      "id": "scrape-title",
+      "capability_refs": [
+        "mcp_server:aio-crw"
+      ],
+      "title": "Read a page title",
+      "input_or_trigger": "Use crw_scrape on https://example.com and report the title.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return the title Example Domain.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/README.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/README.md": "f38d5a9973e3a99e2ac239c48c1d723ac971223102c9127caf201848a3faadcb"
+      }
+    },
+    {
+      "id": "crw",
+      "capability_refs": [
+        "skill:crw"
+      ],
+      "title": "Choose a web tool",
+      "input_or_trigger": "Read https://example.com and choose the appropriate CRW tool.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Select scrape for a single page and return its title.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw/SKILL.md": "5a8a846745b064ff8301878904f190b4fa685f7b483b91c2c0978a45a959e158"
+      }
+    },
+    {
+      "id": "crw-best-practices",
+      "capability_refs": [
+        "skill:crw-best-practices"
+      ],
+      "title": "Plan a bounded lookup",
+      "input_or_trigger": "Plan how to read https://example.com efficiently.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Choose bounded retrieval with a small output.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-best-practices/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-best-practices/SKILL.md": "340aa7b8f4c7aa32a9231608fc1ca72be11fc0a465f398e34bbac1b5ff98c1f9"
+      }
+    },
+    {
+      "id": "crw-browser-act",
+      "capability_refs": [
+        "skill:crw-browser-act"
+      ],
+      "title": "Fill in a form",
+      "input_or_trigger": "Open a user-provided test form and type the supplied values.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Use browser actions to fill the form.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-browser-act/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-browser-act/SKILL.md": "11cf40b81683f6809210f65195b5c839da54e3bf04a789e0c6f588d38fffd7f1"
+      }
+    },
+    {
+      "id": "crw-crawl",
+      "capability_refs": [
+        "skill:crw-crawl"
+      ],
+      "title": "Crawl a small site",
+      "input_or_trigger": "Crawl https://example.com with a page limit of two.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Start a crawl and poll for its results.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-crawl/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-crawl/SKILL.md": "b1a2b700988ee9fbdeb5d7a2a5f0b97c9e22122b8eea3d86bbe289a9212eca71"
+      }
+    },
+    {
+      "id": "crw-dynamic-search",
+      "capability_refs": [
+        "skill:crw-dynamic-search"
+      ],
+      "title": "Search a dynamic site",
+      "input_or_trigger": "Search a user-provided JavaScript search page for a supplied query.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Use the dynamic search workflow and report matching results.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-dynamic-search/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-dynamic-search/SKILL.md": "0be70a7f33e1470ceaf55399ac0fdf9bf363fc992dd59dc7aef0473f1573348a"
+      }
+    },
+    {
+      "id": "crw-extract",
+      "capability_refs": [
+        "skill:crw-extract"
+      ],
+      "title": "Extract a title",
+      "input_or_trigger": "Extract the title from https://example.com.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return the requested field.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-extract/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-extract/SKILL.md": "2a511f54c3286737ab8385beca606d428b35895d4f716b27f019b36554ccff41"
+      }
+    },
+    {
+      "id": "crw-map",
+      "capability_refs": [
+        "skill:crw-map"
+      ],
+      "title": "Map a site",
+      "input_or_trigger": "List links under https://example.com.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return discovered links.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-map/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-map/SKILL.md": "2dbede7377cb01fafd00a488fc39c150bf76770a8e8cb765ac65397b553d5778"
+      }
+    },
+    {
+      "id": "crw-migrate",
+      "capability_refs": [
+        "skill:crw-migrate"
+      ],
+      "title": "Migrate an integration",
+      "input_or_trigger": "Show how to move a Firecrawl scrape request to CRW.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Explain the compatible API and endpoint configuration.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-migrate/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-migrate/SKILL.md": "a233539e084546d2ba6d6def495752300c9145d1b2e5c3c141316e44c5f27129"
+      }
+    },
+    {
+      "id": "crw-parse",
+      "capability_refs": [
+        "skill:crw-parse"
+      ],
+      "title": "Parse a document",
+      "input_or_trigger": "Parse the user-provided HTML document.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return structured content from the supplied input.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-parse/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-parse/SKILL.md": "909ebead30b54d3b1efbd7349c7a1a67ed13794004f3d25c1bbd631212a7dfd1"
+      }
+    },
+    {
+      "id": "crw-research",
+      "capability_refs": [
+        "skill:crw-research"
+      ],
+      "title": "Research a topic",
+      "input_or_trigger": "Research a supplied topic using a bounded number of public sources.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return findings linked to sources.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-research/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-research/SKILL.md": "5a26275ee6b4d4b7cb9b4a962785fd8eb625af3e8e74cbf1864d66301247c3f7"
+      }
+    },
+    {
+      "id": "crw-scrape",
+      "capability_refs": [
+        "skill:crw-scrape"
+      ],
+      "title": "Read a page",
+      "input_or_trigger": "Scrape https://example.com.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return the page content.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-scrape/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-scrape/SKILL.md": "0cfc89e30dfd2ac0136202ceb6b460cd1b2f0fc8e9fc594ad10ea9bc642adbd8"
+      }
+    },
+    {
+      "id": "crw-search",
+      "capability_refs": [
+        "skill:crw-search"
+      ],
+      "title": "Search the web",
+      "input_or_trigger": "Search the web for Example Domain.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return relevant results.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-search/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-search/SKILL.md": "fee73c3cd59cef015efdc7f4b3156239204a4aa9d8fa1c3ed598a3bfd35f9710"
+      }
+    },
+    {
+      "id": "crw-self-host",
+      "capability_refs": [
+        "skill:crw-self-host"
+      ],
+      "title": "Configure a server",
+      "input_or_trigger": "Explain how to connect this plugin to my existing CRW endpoint.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Describe endpoint setup and a smoke test.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-self-host/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-self-host/SKILL.md": "d9ecbd6d2013f66eae91f56ad700f9c7922c0582446d6f2d2c4ac895518281dd"
+      }
+    },
+    {
+      "id": "crw-watch",
+      "capability_refs": [
+        "skill:crw-watch"
+      ],
+      "title": "Watch a page",
+      "input_or_trigger": "Explain how to watch https://example.com for changes.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Describe a bounded page monitoring workflow.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw/skills/crw-watch/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw/skills/crw-watch/SKILL.md": "9d04dab832cfc7be9f784b2cba02063fa16cbebc5a7e494a9b4686ca337aed67"
+      }
+    }
+  ],
+  "aio-crw-nightly": [
+    {
+      "id": "scrape-title",
+      "capability_refs": [
+        "mcp_server:aio-crw-nightly"
+      ],
+      "title": "Read a page title",
+      "input_or_trigger": "Use crw_scrape on https://example.com and report the title.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return the title Example Domain.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/README.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/README.md": "f1c544e84e71065656c535f1ed966165aa9136295048f5b6477828d5bdb5c9ce"
+      }
+    },
+    {
+      "id": "crw",
+      "capability_refs": [
+        "skill:crw"
+      ],
+      "title": "Choose a web tool",
+      "input_or_trigger": "Read https://example.com and choose the appropriate CRW tool.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Select scrape for a single page and return its title.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw/SKILL.md": "5a8a846745b064ff8301878904f190b4fa685f7b483b91c2c0978a45a959e158"
+      }
+    },
+    {
+      "id": "crw-best-practices",
+      "capability_refs": [
+        "skill:crw-best-practices"
+      ],
+      "title": "Plan a bounded lookup",
+      "input_or_trigger": "Plan how to read https://example.com efficiently.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Choose bounded retrieval with a small output.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-best-practices/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-best-practices/SKILL.md": "340aa7b8f4c7aa32a9231608fc1ca72be11fc0a465f398e34bbac1b5ff98c1f9"
+      }
+    },
+    {
+      "id": "crw-browser-act",
+      "capability_refs": [
+        "skill:crw-browser-act"
+      ],
+      "title": "Fill in a form",
+      "input_or_trigger": "Open a user-provided test form and type the supplied values.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Use browser actions to fill the form.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-browser-act/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-browser-act/SKILL.md": "11cf40b81683f6809210f65195b5c839da54e3bf04a789e0c6f588d38fffd7f1"
+      }
+    },
+    {
+      "id": "crw-crawl",
+      "capability_refs": [
+        "skill:crw-crawl"
+      ],
+      "title": "Crawl a small site",
+      "input_or_trigger": "Crawl https://example.com with a page limit of two.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Start a crawl and poll for its results.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-crawl/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-crawl/SKILL.md": "b1a2b700988ee9fbdeb5d7a2a5f0b97c9e22122b8eea3d86bbe289a9212eca71"
+      }
+    },
+    {
+      "id": "crw-dynamic-search",
+      "capability_refs": [
+        "skill:crw-dynamic-search"
+      ],
+      "title": "Search a dynamic site",
+      "input_or_trigger": "Search a user-provided JavaScript search page for a supplied query.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Use the dynamic search workflow and report matching results.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-dynamic-search/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-dynamic-search/SKILL.md": "0be70a7f33e1470ceaf55399ac0fdf9bf363fc992dd59dc7aef0473f1573348a"
+      }
+    },
+    {
+      "id": "crw-extract",
+      "capability_refs": [
+        "skill:crw-extract"
+      ],
+      "title": "Extract a title",
+      "input_or_trigger": "Extract the title from https://example.com.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return the requested field.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-extract/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-extract/SKILL.md": "2a511f54c3286737ab8385beca606d428b35895d4f716b27f019b36554ccff41"
+      }
+    },
+    {
+      "id": "crw-map",
+      "capability_refs": [
+        "skill:crw-map"
+      ],
+      "title": "Map a site",
+      "input_or_trigger": "List links under https://example.com.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return discovered links.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-map/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-map/SKILL.md": "2dbede7377cb01fafd00a488fc39c150bf76770a8e8cb765ac65397b553d5778"
+      }
+    },
+    {
+      "id": "crw-migrate",
+      "capability_refs": [
+        "skill:crw-migrate"
+      ],
+      "title": "Migrate an integration",
+      "input_or_trigger": "Show how to move a Firecrawl scrape request to CRW.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Explain the compatible API and endpoint configuration.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-migrate/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-migrate/SKILL.md": "a233539e084546d2ba6d6def495752300c9145d1b2e5c3c141316e44c5f27129"
+      }
+    },
+    {
+      "id": "crw-parse",
+      "capability_refs": [
+        "skill:crw-parse"
+      ],
+      "title": "Parse a document",
+      "input_or_trigger": "Parse the user-provided HTML document.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return structured content from the supplied input.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-parse/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-parse/SKILL.md": "909ebead30b54d3b1efbd7349c7a1a67ed13794004f3d25c1bbd631212a7dfd1"
+      }
+    },
+    {
+      "id": "crw-research",
+      "capability_refs": [
+        "skill:crw-research"
+      ],
+      "title": "Research a topic",
+      "input_or_trigger": "Research a supplied topic using a bounded number of public sources.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return findings linked to sources.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-research/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-research/SKILL.md": "5a26275ee6b4d4b7cb9b4a962785fd8eb625af3e8e74cbf1864d66301247c3f7"
+      }
+    },
+    {
+      "id": "crw-scrape",
+      "capability_refs": [
+        "skill:crw-scrape"
+      ],
+      "title": "Read a page",
+      "input_or_trigger": "Scrape https://example.com.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return the page content.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-scrape/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-scrape/SKILL.md": "0cfc89e30dfd2ac0136202ceb6b460cd1b2f0fc8e9fc594ad10ea9bc642adbd8"
+      }
+    },
+    {
+      "id": "crw-search",
+      "capability_refs": [
+        "skill:crw-search"
+      ],
+      "title": "Search the web",
+      "input_or_trigger": "Search the web for Example Domain.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Return relevant results.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-search/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-search/SKILL.md": "fee73c3cd59cef015efdc7f4b3156239204a4aa9d8fa1c3ed598a3bfd35f9710"
+      }
+    },
+    {
+      "id": "crw-self-host",
+      "capability_refs": [
+        "skill:crw-self-host"
+      ],
+      "title": "Configure a server",
+      "input_or_trigger": "Explain how to connect this plugin to my existing CRW endpoint.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Describe endpoint setup and a smoke test.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-self-host/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-self-host/SKILL.md": "d9ecbd6d2013f66eae91f56ad700f9c7922c0582446d6f2d2c4ac895518281dd"
+      }
+    },
+    {
+      "id": "crw-watch",
+      "capability_refs": [
+        "skill:crw-watch"
+      ],
+      "title": "Watch a page",
+      "input_or_trigger": "Explain how to watch https://example.com for changes.",
+      "platform": "Claude or Codex desktop",
+      "prerequisites": [
+        "Install Node.js 22 or later and connect to a running CRW server."
+      ],
+      "expected_behavior": "Describe a bounded page monitoring workflow.",
+      "sources": [
+        {
+          "path": "plugins/aio-crw-nightly/skills/crw-watch/SKILL.md"
+        }
+      ],
+      "evidence": "reviewed_illustration",
+      "reviewed_commit": "39d65d274bcb19a23097ba9da7c7ed18fd151730",
+      "source_digests": {
+        "plugins/aio-crw-nightly/skills/crw-watch/SKILL.md": "9d04dab832cfc7be9f784b2cba02063fa16cbebc5a7e494a9b4686ca337aed67"
+      }
+    }
   ]
 }

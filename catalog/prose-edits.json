@@ -80,5 +80,149 @@
       "before": "when the Codex CLI and its background daemon report different versions.",
       "after": "when the Codex command-line tool and its background daemon report different versions."
     }
+  ],
+  "aio-crw": [
+    {
+      "path": "plugins/aio-crw/skills/crw/SKILL.md",
+      "before": "Scrape, crawl, map, search, parse, and extract web data with fastCRW \u2014 the\nopen-source, self-hostable Firecrawl alternative (single Rust binary, ~14 MB\nRAM, Firecrawl-compatible /v1 + /v2 API). Use whenever the user needs page\ncontent, site-wide extraction, URL discovery, web search, PDF parsing,\nstructured JSON from pages, or change tracking. Also use when the user\nmentions Firecrawl, Tavily, Crawl4AI, or \"scrape/crawl/map/fetch/get the\npage/read this site/search the web\" \u2014 crw is a drop-in for the Firecrawl SDKs.\n",
+      "after": "Select scrape for a single page and return its title."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-best-practices/SKILL.md",
+      "before": "Reference skill for building production-ready crw integrations. Covers verb\nselection, call surfaces (CLI/MCP/REST), post-filtering strategies, context-window\nhygiene, Hybrid RAG patterns, common pitfalls, and crw-specific operational\nconsiderations (search backend limits, renderer pool, proxy rotation). Load this when\nwriting application code that embeds crw, designing a multi-step agent workflow,\nor debugging an integration that isn't behaving as expected.\n",
+      "after": "Choose bounded retrieval with a small output."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-browser-act/SKILL.md",
+      "before": "Fill in and submit a web form for the user in the crw stack's stealth\nChrome: type into fields, tick the terms box, click Check, Search, or Submit,\nthen read the result. Use when the answer sits behind a form or a button\nrather than at a URL, such as looking up a plate or a tracking number,\nentering a value and submitting it, accepting terms to continue, or signing\nup. crw's scrape reads pages but has no click or type actions, so this is\nthe step after it.\n",
+      "after": "Use browser actions to fill the form."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-crawl/SKILL.md",
+      "before": "Crawl an entire website or section and extract content from every page.\nUse when you need content from many pages under a common URL prefix:\n\"crawl the whole site\", \"get all docs pages\", \"scrape every blog post\",\n\"download the full docs for RAG\", \"extract all pages under /api\". Async\nBFS \u2014 starts a job and polls for results. Step 4 of the crw workflow ladder.\n",
+      "after": "Start a crawl and poll for its results."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-dynamic-search/SKILL.md",
+      "before": "Programmatic web search and scrape with context isolation. Use for any research\ntask where you need to search the web, filter results, and extract specific\ninformation \u2014 without flooding your context window with raw HTML and boilerplate.\nThis is the single biggest token-saver in the crw skill set. Triggered by \"search\nfor\", \"look up\", \"find\", \"research\", \"what's the latest on\", or any query that\nrequires current web information. Also use when asked to \"search and filter\", \"find\nthe important parts\", or any task where you suspect the raw output will be large\n(multi-page scrapes, news aggregation, competitive research).\n",
+      "after": "Use the dynamic search workflow and report matching results."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-extract/SKILL.md",
+      "before": "Extract a typed JSON object from one or more web pages against a JSON Schema\nwith fastCRW. Use when you need structured data \u2014 \"get the price and stock\nstatus\", \"extract all job listings as JSON\", \"pull structured fields from this\npage\". Step 6 of the crw workflow ladder.\n",
+      "after": "Return the requested field."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-map/SKILL.md",
+      "before": "Discover all URLs on a website without fetching content \u2014 fast, low-cost\nURL inventory via sitemap.xml + link extraction BFS. Use when you need to\nknow which pages exist before deciding what to scrape or crawl: \"list all\npages\", \"find URLs on this site\", \"discover links\", \"what pages does this\nsite have\", \"map the site\". Step 3 of the crw workflow ladder.\n",
+      "after": "Return discovered links."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-migrate/SKILL.md",
+      "before": "Coming from Firecrawl? Switch to fastCRW in one line. Use when the user\nhas existing Firecrawl SDK code (firecrawl-py, firecrawl-js, REST calls,\nor an MCP config) and wants to point it at fastCRW \u2014 managed or\nself-hosted. Covers the exact base_url swap, which endpoints are\ndrop-in, which have gaps, and how to verify the switch worked.\n",
+      "after": "Explain the compatible API and endpoint configuration."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-parse/SKILL.md",
+      "before": "Parse a local or remote FILE (PDF) into markdown or structured JSON with\nfastCRW. Use when the source is a file on disk \u2014 \"parse this PDF\", \"extract\ntext from this document\", \"read this report\", \"convert PDF to markdown\".\nRouting rule: URL \u2192 use crw-scrape; file on disk \u2192 use crw-parse. Step 5\nof the crw workflow ladder.\n",
+      "after": "Return structured content from the supplied input."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-research/SKILL.md",
+      "before": "Find ALL the arXiv papers that answer a research question, using fastCRW's\nFirecrawl-compatible Research API. Use when the ask is to survey a literature,\nenumerate papers on a topic, find what a paper compares against or builds on,\nlist the best models on a benchmark, or recover a paper from a vague\ndescription \u2014 \"papers that do X\", \"what does X benchmark against\", \"best\nopen model on Y\", \"find the paper that ...\". Reaches 61.0% recall on the\nArXivQA benchmark vs Firecrawl's Research Index 53.3%.\n",
+      "after": "Return findings linked to sources."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-scrape/SKILL.md",
+      "before": "Scrape a single known URL into clean markdown / HTML / links / structured\nJSON with fastCRW. Use when you already have the URL and want the page\ncontent \u2014 \"scrape\", \"grab\", \"fetch\", \"pull\", \"read this page\", \"get the\ncontent of\". Handles JavaScript-rendered SPAs automatically. Step 2 of the\ncrw workflow ladder.\n",
+      "after": "Return the page content."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-search/SKILL.md",
+      "before": "Search the web with fastCRW and get titles, URLs, and descriptions.\nUse when you have a question or topic but not a URL \u2014 \"search for\",\n\"find pages about\", \"look up\", \"what is\", \"who is\", \"latest news on\",\n\"find docs for\". Own search backend: self-hosted, no API key, no per-query\ncost, high recall via meta-search aggregation. Step 1 of the crw\nworkflow ladder.\n",
+      "after": "Return relevant results."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-self-host/SKILL.md",
+      "before": "Stand up your own fastCRW API server \u2014 single binary, Docker, or\ndocker-compose with a bundled search-backend sidecar. Use when the user wants\nto run crw locally or on their own infra, configure renderers/proxies/\nauth/LLM extraction, or understand the embedded vs proxy MCP modes.\n",
+      "after": "Describe endpoint setup and a smoke test."
+    },
+    {
+      "path": "plugins/aio-crw/skills/crw-watch/SKILL.md",
+      "before": "Detect what changed between two page snapshots with fastCRW \u2014 stateless diff\nas a REST primitive. Use when you need to track content changes, monitor a\npage for updates, or build a cron-based alert system: \"has this page changed?\",\n\"alert me when pricing changes\", \"diff this week's scrape against last week's\".\nStep 7 of the crw workflow ladder.\n",
+      "after": "Describe a bounded page monitoring workflow."
+    }
+  ],
+  "aio-crw-nightly": [
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw/SKILL.md",
+      "before": "Scrape, crawl, map, search, parse, and extract web data with fastCRW \u2014 the\nopen-source, self-hostable Firecrawl alternative (single Rust binary, ~14 MB\nRAM, Firecrawl-compatible /v1 + /v2 API). Use whenever the user needs page\ncontent, site-wide extraction, URL discovery, web search, PDF parsing,\nstructured JSON from pages, or change tracking. Also use when the user\nmentions Firecrawl, Tavily, Crawl4AI, or \"scrape/crawl/map/fetch/get the\npage/read this site/search the web\" \u2014 crw is a drop-in for the Firecrawl SDKs.\n",
+      "after": "Select scrape for a single page and return its title."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-best-practices/SKILL.md",
+      "before": "Reference skill for building production-ready crw integrations. Covers verb\nselection, call surfaces (CLI/MCP/REST), post-filtering strategies, context-window\nhygiene, Hybrid RAG patterns, common pitfalls, and crw-specific operational\nconsiderations (search backend limits, renderer pool, proxy rotation). Load this when\nwriting application code that embeds crw, designing a multi-step agent workflow,\nor debugging an integration that isn't behaving as expected.\n",
+      "after": "Choose bounded retrieval with a small output."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-browser-act/SKILL.md",
+      "before": "Fill in and submit a web form for the user in the crw stack's stealth\nChrome: type into fields, tick the terms box, click Check, Search, or Submit,\nthen read the result. Use when the answer sits behind a form or a button\nrather than at a URL, such as looking up a plate or a tracking number,\nentering a value and submitting it, accepting terms to continue, or signing\nup. crw's scrape reads pages but has no click or type actions, so this is\nthe step after it.\n",
+      "after": "Use browser actions to fill the form."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-crawl/SKILL.md",
+      "before": "Crawl an entire website or section and extract content from every page.\nUse when you need content from many pages under a common URL prefix:\n\"crawl the whole site\", \"get all docs pages\", \"scrape every blog post\",\n\"download the full docs for RAG\", \"extract all pages under /api\". Async\nBFS \u2014 starts a job and polls for results. Step 4 of the crw workflow ladder.\n",
+      "after": "Start a crawl and poll for its results."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-dynamic-search/SKILL.md",
+      "before": "Programmatic web search and scrape with context isolation. Use for any research\ntask where you need to search the web, filter results, and extract specific\ninformation \u2014 without flooding your context window with raw HTML and boilerplate.\nThis is the single biggest token-saver in the crw skill set. Triggered by \"search\nfor\", \"look up\", \"find\", \"research\", \"what's the latest on\", or any query that\nrequires current web information. Also use when asked to \"search and filter\", \"find\nthe important parts\", or any task where you suspect the raw output will be large\n(multi-page scrapes, news aggregation, competitive research).\n",
+      "after": "Use the dynamic search workflow and report matching results."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-extract/SKILL.md",
+      "before": "Extract a typed JSON object from one or more web pages against a JSON Schema\nwith fastCRW. Use when you need structured data \u2014 \"get the price and stock\nstatus\", \"extract all job listings as JSON\", \"pull structured fields from this\npage\". Step 6 of the crw workflow ladder.\n",
+      "after": "Return the requested field."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-map/SKILL.md",
+      "before": "Discover all URLs on a website without fetching content \u2014 fast, low-cost\nURL inventory via sitemap.xml + link extraction BFS. Use when you need to\nknow which pages exist before deciding what to scrape or crawl: \"list all\npages\", \"find URLs on this site\", \"discover links\", \"what pages does this\nsite have\", \"map the site\". Step 3 of the crw workflow ladder.\n",
+      "after": "Return discovered links."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-migrate/SKILL.md",
+      "before": "Coming from Firecrawl? Switch to fastCRW in one line. Use when the user\nhas existing Firecrawl SDK code (firecrawl-py, firecrawl-js, REST calls,\nor an MCP config) and wants to point it at fastCRW \u2014 managed or\nself-hosted. Covers the exact base_url swap, which endpoints are\ndrop-in, which have gaps, and how to verify the switch worked.\n",
+      "after": "Explain the compatible API and endpoint configuration."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-parse/SKILL.md",
+      "before": "Parse a local or remote FILE (PDF) into markdown or structured JSON with\nfastCRW. Use when the source is a file on disk \u2014 \"parse this PDF\", \"extract\ntext from this document\", \"read this report\", \"convert PDF to markdown\".\nRouting rule: URL \u2192 use crw-scrape; file on disk \u2192 use crw-parse. Step 5\nof the crw workflow ladder.\n",
+      "after": "Return structured content from the supplied input."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-research/SKILL.md",
+      "before": "Find ALL the arXiv papers that answer a research question, using fastCRW's\nFirecrawl-compatible Research API. Use when the ask is to survey a literature,\nenumerate papers on a topic, find what a paper compares against or builds on,\nlist the best models on a benchmark, or recover a paper from a vague\ndescription \u2014 \"papers that do X\", \"what does X benchmark against\", \"best\nopen model on Y\", \"find the paper that ...\". Reaches 61.0% recall on the\nArXivQA benchmark vs Firecrawl's Research Index 53.3%.\n",
+      "after": "Return findings linked to sources."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-scrape/SKILL.md",
+      "before": "Scrape a single known URL into clean markdown / HTML / links / structured\nJSON with fastCRW. Use when you already have the URL and want the page\ncontent \u2014 \"scrape\", \"grab\", \"fetch\", \"pull\", \"read this page\", \"get the\ncontent of\". Handles JavaScript-rendered SPAs automatically. Step 2 of the\ncrw workflow ladder.\n",
+      "after": "Return the page content."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-search/SKILL.md",
+      "before": "Search the web with fastCRW and get titles, URLs, and descriptions.\nUse when you have a question or topic but not a URL \u2014 \"search for\",\n\"find pages about\", \"look up\", \"what is\", \"who is\", \"latest news on\",\n\"find docs for\". Own search backend: self-hosted, no API key, no per-query\ncost, high recall via meta-search aggregation. Step 1 of the crw\nworkflow ladder.\n",
+      "after": "Return relevant results."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-self-host/SKILL.md",
+      "before": "Stand up your own fastCRW API server \u2014 single binary, Docker, or\ndocker-compose with a bundled search-backend sidecar. Use when the user wants\nto run crw locally or on their own infra, configure renderers/proxies/\nauth/LLM extraction, or understand the embedded vs proxy MCP modes.\n",
+      "after": "Describe endpoint setup and a smoke test."
+    },
+    {
+      "path": "plugins/aio-crw-nightly/skills/crw-watch/SKILL.md",
+      "before": "Detect what changed between two page snapshots with fastCRW \u2014 stateless diff\nas a REST primitive. Use when you need to track content changes, monitor a\npage for updates, or build a cron-based alert system: \"has this page changed?\",\n\"alert me when pricing changes\", \"diff this week's scrape against last week's\".\nStep 7 of the crw workflow ladder.\n",
+      "after": "Describe a bounded page monitoring workflow."
+    }
   ]
 }

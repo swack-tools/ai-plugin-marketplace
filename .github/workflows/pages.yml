@@ -15,7 +15,7 @@ on:
         required: false
         type: string
   schedule:
-    - cron: '17 6 * * *'
+    - cron: '47 */6 * * *'
 
 permissions:
   contents: read

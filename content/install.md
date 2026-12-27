@@ -6,7 +6,7 @@ Open **Customize → Plugins → Add → Add marketplace → Add from GitHub**, 
 swack-tools/ai-plugin-marketplace
 ```
 
-Install **Vale**, **Trakt MCP**, **Token Max**, **Colab Pilot**, or **Agent Relay**. Claude.ai uses the same account-level plugin manager when marketplace plugins are available to your plan/organization. Organization admins may need to approve plugins or connectors.
+Install **Vale**, **Trakt MCP**, **Token Max**, **Colab Pilot**, **Agent Relay**, **AIO CRW**, or **AIO CRW - Nightly**. Claude.ai uses the same account-level plugin manager when marketplace plugins are available to your plan/organization. Organization admins may need to approve plugins or connectors.
 
 ## Install with the Claude command-line tool
 
@@ -50,6 +50,28 @@ agy plugin install https://github.com/swack-tools/colab-pilot-ai-plugin
 agy plugin install https://github.com/swack-tools/agent-relay-ai-plugin
 ```
 
+## Choose a release channel
+
+Start a CRW server and install Node.js 22 or later. The
+[desktop installer](https://swack-tools.github.io/crw-build-aio-mcp/) can set
+the server URL for you. For a manual installation, set `CRW_API_URL` in the
+client environment. The default server is `http://127.0.0.1:3000`.
+
+After adding the marketplace, run the command for your client.
+Use `aio-crw-nightly` in place of `aio-crw` for the nightly channel.
+
+```sh
+claude plugin install aio-crw@swack-tools-community
+codex plugin add aio-crw@swack-tools-community
+```
+
+In Antigravity, extract the Antigravity ZIP from your channel's download page.
+Open the extracted folder in a terminal and run `agy plugin install .`
+Restart your client and ask it to use `crw_scrape` on `https://example.com`.
+Each successful nightly publishes a new version. Enable automatic updates in
+clients that support them or use the update commands below. For a direct
+installation, download the latest archive. Install it again.
+
 ## Upload a plugin archive
 
 Open a plugin page and choose its verified release download for your client. A release becomes available here after both client archives pass verification.
@@ -75,7 +97,7 @@ codex plugin add vale@swack-tools-community
 codex plugin remove vale@swack-tools-community
 ```
 
-Replace `vale` with `trakt-mcp`, `token-max`, `colab-pilot`, or `agent-relay` as needed. Review each plugin repository for its permissions and connection requirements.
+Replace `vale` with `trakt-mcp`, `token-max`, `colab-pilot`, `agent-relay`, `aio-crw`, or `aio-crw-nightly` as needed. Review each plugin repository for its permissions and connection requirements.
 
 
 ## Import a marketplace in an eligible workspace

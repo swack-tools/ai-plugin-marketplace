@@ -73,6 +73,34 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "aio-crw",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/swack-tools/crw-build-aio-mcp.git",
+        "path": "plugins/aio-crw",
+        "ref": "plugins-stable"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "aio-crw-nightly",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/swack-tools/crw-build-aio-mcp.git",
+        "path": "plugins/aio-crw-nightly",
+        "ref": "plugins-nightly"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }
