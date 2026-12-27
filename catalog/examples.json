@@ -1252,7 +1252,9 @@
       "input_or_trigger": "Open a user-provided test form and type the supplied values.",
       "platform": "Claude or Codex desktop",
       "prerequisites": [
-        "Install Node.js 22 or later and connect to a running CRW server."
+        "Install Node.js 22 or later and connect to a running CRW server.",
+        "Use scripts/browser-act.sh and scripts/browser-act.js from the CRW source checkout or installed release bundle.",
+        "Access the running chrome-stealth container. For Docker, set CRW_EXEC=docker. For Kubernetes, use the correct context and CRW_NAMESPACE."
       ],
       "expected_behavior": "Use browser actions to fill the form.",
       "sources": [
@@ -1599,7 +1601,9 @@
       "input_or_trigger": "Open a user-provided test form and type the supplied values.",
       "platform": "Claude or Codex desktop",
       "prerequisites": [
-        "Install Node.js 22 or later and connect to a running CRW server."
+        "Install Node.js 22 or later and connect to a running CRW server.",
+        "Use scripts/browser-act.sh and scripts/browser-act.js from the CRW source checkout or installed release bundle.",
+        "Access the running chrome-stealth container. For Docker, set CRW_EXEC=docker. For Kubernetes, use the correct context and CRW_NAMESPACE."
       ],
       "expected_behavior": "Use browser actions to fill the form.",
       "sources": [

@@ -55,7 +55,8 @@ agy plugin install https://github.com/swack-tools/agent-relay-ai-plugin
 Start a CRW server and install Node.js 22 or later. The
 [desktop installer](https://swack-tools.github.io/crw-build-aio-mcp/) can set
 the server URL for you. For a manual installation, set `CRW_API_URL` in the
-client environment. The default server is `http://127.0.0.1:3000`.
+client environment. The stable plugin defaults to `http://127.0.0.1:3000`.
+The nightly plugin defaults to `http://127.0.0.1:3001`.
 
 After adding the marketplace, run the command for your client.
 Use `aio-crw-nightly` in place of `aio-crw` for the nightly channel.
@@ -71,6 +72,12 @@ Restart your client and ask it to use `crw_scrape` on `https://example.com`.
 Each successful nightly publishes a new version. Enable automatic updates in
 clients that support them or use the update commands below. For a direct
 installation, download the latest archive. Install it again.
+
+Form actions also require `scripts/browser-act.sh` and `scripts/browser-act.js`
+from a CRW source checkout or the installed release bundle. Run the script from
+that folder with access to the running chrome-stealth container. For Docker,
+set `CRW_EXEC=docker`. For Kubernetes, use the correct context and set
+`CRW_NAMESPACE` if the namespace differs from `crw`.
 
 ## Upload a plugin archive
 
