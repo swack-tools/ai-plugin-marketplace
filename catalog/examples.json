@@ -1387,7 +1387,7 @@
         "skill:crw-parse"
       ],
       "title": "Parse a document",
-      "input_or_trigger": "Parse the user-provided HTML document.",
+      "input_or_trigger": "Parse the user-provided PDF document.",
       "platform": "Claude or Codex desktop",
       "prerequisites": [
         "Install Node.js 22 or later and connect to a running CRW server."
@@ -1410,10 +1410,10 @@
         "skill:crw-research"
       ],
       "title": "Research a topic",
-      "input_or_trigger": "Research a supplied topic using a bounded number of public sources.",
+      "input_or_trigger": "Find arXiv papers about a supplied research topic.",
       "platform": "Claude or Codex desktop",
       "prerequisites": [
-        "Install Node.js 22 or later and connect to a running CRW server."
+        "Set FASTCRW_API_KEY to a hosted fastCRW API key from https://fastcrw.com/dashboard. The research skill uses https://api.fastcrw.com."
       ],
       "expected_behavior": "Return findings linked to sources.",
       "sources": [
@@ -1734,7 +1734,7 @@
         "skill:crw-parse"
       ],
       "title": "Parse a document",
-      "input_or_trigger": "Parse the user-provided HTML document.",
+      "input_or_trigger": "Parse the user-provided PDF document.",
       "platform": "Claude or Codex desktop",
       "prerequisites": [
         "Install Node.js 22 or later and connect to a running CRW server."
@@ -1757,10 +1757,10 @@
         "skill:crw-research"
       ],
       "title": "Research a topic",
-      "input_or_trigger": "Research a supplied topic using a bounded number of public sources.",
+      "input_or_trigger": "Find arXiv papers about a supplied research topic.",
       "platform": "Claude or Codex desktop",
       "prerequisites": [
-        "Install Node.js 22 or later and connect to a running CRW server."
+        "Set FASTCRW_API_KEY to a hosted fastCRW API key from https://fastcrw.com/dashboard. The research skill uses https://api.fastcrw.com."
       ],
       "expected_behavior": "Return findings linked to sources.",
       "sources": [
