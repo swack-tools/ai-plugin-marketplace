@@ -4,6 +4,16 @@ import unittest
 from pathlib import Path
 
 class SiteTests(unittest.TestCase):
+    def test_json_privacy_scans_decoded_values_and_keys(self):
+        from scripts.check_site import check_site
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);path=root/'catalog.json'
+            path.write_text(json.dumps({'notes':'command '+chr(92)+'\n  --flag'}))
+            self.assertEqual(check_site(root,{'projects':[]}),[])
+            for value in [{'notes':chr(92)*2+'server/share'}, {chr(47)+'Users/example/private.txt':'value'}, {'nested':[{'token':'github_pat_'+'x'*20}]}]:
+                path.write_text(json.dumps(value))
+                self.assertEqual(check_site(root,{'projects':[]}),['Private data pattern: catalog.json'])
+
     def test_broken_links_and_duplicate_ids_are_errors(self):
         from scripts.check_site import check_site
         with tempfile.TemporaryDirectory() as tmp:

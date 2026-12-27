@@ -4,6 +4,25 @@ from pathlib import Path
 from scripts.catalog.models import SourceRef,CatalogError
 
 class RenderTests(unittest.TestCase):
+    def test_release_notes_keep_pinned_links_and_unwrap_mutable_sources(self):
+        from scripts.catalog.render import render_content
+        root='https://github.com/swack-tools/crw-build-aio-mcp'
+        pinned=root+'/blob/'+'a'*40+'/docs/install.md'
+        html=render_content({'format':'markdown','text':f'[Mutable guide]({root}/blob/main/docs/install.md) [Pinned guide]({pinned}) [Release]({root}/releases/tag/v0.0.9)'})
+        self.assertIn('Mutable guide',html)
+        self.assertNotIn('/blob/main/',html)
+        self.assertIn(pinned,html)
+        self.assertIn('/releases/tag/v0.0.9',html)
+
+    def test_release_relative_mutable_links_are_unwrapped_after_resolution(self):
+        from scripts.catalog.render import render_content
+        root='https://github.com/swack-tools/crw-build-aio-mcp'
+        pinned='/swack-tools/crw-build-aio-mcp/blob/'+'a'*40+'/docs/install.md'
+        html=render_content({'format':'markdown','release_url':root+'/releases/tag/v0.0.9','text':f'[Mutable](/swack-tools/crw-build-aio-mcp/blob/main/docs/install.md) [Pinned]({pinned})'})
+        self.assertIn('Mutable',html)
+        self.assertNotIn('/blob/main/',html)
+        self.assertIn('https://github.com'+pinned,html)
+
     def test_relative_navigation_survives_prefix(self):
         from scripts.catalog.render import page_url
         self.assertEqual(page_url('plugins/vale/index.html','assets/site.css'),'../../assets/site.css')

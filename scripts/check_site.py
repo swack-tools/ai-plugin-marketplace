@@ -19,7 +19,18 @@ def check_site(output,catalog):
         if path.suffix not in ('.html','.json','.css','.js','.svg','.xml') and path.name not in ('CNAME','.nojekyll'):
             errors.append(f'Unexpected public file: {relative}')
         text=path.read_text()
-        if PRIVATE.search(text): errors.append(f'Private data pattern: {relative}')
+        if path.suffix=='.json':
+            try: value=json.loads(text)
+            except json.JSONDecodeError:
+                errors.append(f'Invalid JSON: {relative}');continue
+            def private_json(item):
+                if isinstance(item,str): return bool(PRIVATE.search(item))
+                if isinstance(item,list): return any(private_json(v) for v in item)
+                if isinstance(item,dict): return any(private_json(k) or private_json(v) for k,v in item.items())
+                return False
+            private=private_json(value)
+        else: private=bool(PRIVATE.search(text))
+        if private: errors.append(f'Private data pattern: {relative}')
         if path.suffix!='.html':continue
         soup=BeautifulSoup(text,'html.parser')
         if not soup.select_one('html[lang=en]') or not soup.select_one('main') or len(soup.select('h1'))!=1: errors.append(f'Invalid landmarks: {relative}')
