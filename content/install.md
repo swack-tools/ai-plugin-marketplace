@@ -41,6 +41,11 @@ codex plugin add agent-relay@swack-tools-community
 
 Restart or start a new Codex chat after installation. Codex Desktop and command-line tool use the same marketplace catalog.
 
+To check AIO CRW, ask Codex to use `crw_scrape` from `aio-crw` to fetch
+`https://example.com`. Check the server and URL before approving the call.
+Look for **Example Domain**. To check AIO CRW - Nightly, repeat the test
+in a new chat with `aio-crw-nightly`.
+
 ## Antigravity installation
 
 Install **Colab Pilot** or **Agent Relay** directly in Antigravity:

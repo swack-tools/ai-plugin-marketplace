@@ -1,5 +1,5 @@
 {% extends 'base.html' %}{% block main %}<header class="project-hero"><p class="eyebrow">Your first step</p><h1>Add the marketplace<br>and choose your plugins</h1><p class="lede">Pick the instructions for your client. Account permissions and plugin capabilities vary by host.</p></header><div class="prose installation"><h2>Choose your client</h2>
-{% for file,label in [('claude-sync','Claude Desktop • Check the repository and click Sync'),('claude-catalog','Claude Desktop • Check the installed versions beside Added'),('agy-installed','Antigravity • Search Installed for aio-crw'),('agy-nightly','Antigravity • Check the nightly server and page title')] %}
+{% for file,label in [('claude-sync','Claude Desktop • Check the repository and click Sync'),('claude-catalog','Claude Desktop • Check the installed versions beside Added'),('agy-installed','Antigravity • Search Installed for aio-crw'),('agy-stable','Antigravity • Check the stable server and page title'),('agy-nightly','Antigravity • Check the nightly server and page title')] %}
 <figure><img src="{{ url('assets/' ~ file ~ '.png') }}" style="max-width:100%" alt="{{ label }}"><figcaption>{{ label }}</figcaption></figure>
 {% endfor %}
 {{ content(installation) }}</div>{% endblock %}

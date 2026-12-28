@@ -15,8 +15,9 @@ except ModuleNotFoundError:
 # Only publish screenshots reviewed for private content. Recheck each replacement.
 SCREENSHOTS = {
     'assets/agy-installed.png': '199d5dcb6be160a483016314814688d4afe31489b6bd2f9b72124329e1fb841c',
-    'assets/agy-nightly.png': '4426af941599d68101506a0acaed7995500e8cb9aef550d41cd8840ec0786511',
-    'assets/claude-catalog.png': '23d677cbb51e496ee675ba6e485fa083d4336c323862830fe7c13a1f5a10ea8c',
+    'assets/agy-nightly.png': '8605f8f1f87eb5a676560ac3b700a64d311367e59e920fdce4a0eabb9d1fec46',
+    'assets/agy-stable.png': 'd9626265a2c7119eb7ce58a97f49561d7486e6b97813ab132b8a83d6aac543c3',
+    'assets/claude-catalog.png': '545dd515fd56e4c0e14d55ffe8ac0041bab44034274a3bec7174cc36d91171e0',
     'assets/claude-sync.png': '0c6fba83048f05bbd6031654e61f3c2e2f60cc4984087bd1c2717df28c4b53b5',
 }
 
