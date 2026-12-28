@@ -1,23 +1,27 @@
 # Plugin marketplace
 
 A shared marketplace for Vale, Trakt MCP, Token Max, Colab Pilot, Agent Relay, and AIO CRW plugins
-for Claude, Codex, and Antigravity. Add `swack-tools/ai-plugin-marketplace` in
-your client's marketplace settings, then install the plugins you want.
+for Claude, Codex, and Antigravity. Use `swack-tools/ai-plugin-marketplace` in Claude or Codex.
+Install directly in Antigravity.
 
 See the [catalog and installation guide](https://ai.swacktech.com/) for capabilities,
 examples, and available release downloads.
 
 ## Install the marketplace and plugins
 
-In Claude Desktop, add the GitHub marketplace. Choose the plugin you need.
-In ChatGPT Desktop with Codex, use the Codex command-line tool to add the
-marketplace, then select a plugin. Antigravity accepts direct installations.
+In Claude Desktop 20.5529.0, open **Plugins → Add → Add marketplace → Add from a repository**.
+Enter `swack-tools/ai-plugin-marketplace`, select the repository, and click **Sync**.
 
-![Add a marketplace in Claude](site/assets/claude.svg)
+![Check the repository before syncing](site/assets/claude-sync.png)
 
-![Choose a plugin in Codex](site/assets/codex.svg)
+Choose **Aio crw** for stable or **Aio crw nightly** for nightly. Check the version beside **Added**.
 
-![Install an Antigravity archive](site/assets/agy.svg)
+![Both channels in Claude Desktop](site/assets/claude-catalog.png)
+
+In Codex, add the catalog with the command-line tool and open **Plugins**.
+In Antigravity, install the archive directly and check **Plugins → Installed** on **This computer**.
+
+![Search for aio-crw to see both channels in Antigravity](site/assets/agy-installed.png)
 
 Read the [installation steps](content/install.md) for commands and updates.
 Select **AIO CRW** for stable releases or **AIO CRW - Nightly** for daily builds.
