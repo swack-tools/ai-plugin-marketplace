@@ -1,5 +1,6 @@
 """Check static output structure, relative links, and public content."""
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -11,11 +12,24 @@ except ModuleNotFoundError:
     from catalog.render import PRIVATE
 
 
+# Only publish screenshots reviewed for private content. Recheck each replacement.
+SCREENSHOTS = {
+    'assets/agy-installed.png': '199d5dcb6be160a483016314814688d4afe31489b6bd2f9b72124329e1fb841c',
+    'assets/agy-nightly.png': '4426af941599d68101506a0acaed7995500e8cb9aef550d41cd8840ec0786511',
+    'assets/claude-catalog.png': '23d677cbb51e496ee675ba6e485fa083d4336c323862830fe7c13a1f5a10ea8c',
+    'assets/claude-sync.png': '0c6fba83048f05bbd6031654e61f3c2e2f60cc4984087bd1c2717df28c4b53b5',
+}
+
+
 def check_site(output,catalog):
     output=Path(output);errors=[]
     for path in output.rglob('*'):
         if not path.is_file(): continue
         relative=path.relative_to(output).as_posix()
+        if path.suffix == '.png':
+            if hashlib.sha256(path.read_bytes()).hexdigest() != SCREENSHOTS.get(relative):
+                errors.append(f'Unreviewed screenshot: {relative}')
+            continue
         if path.suffix not in ('.html','.json','.css','.js','.svg','.xml') and path.name not in ('CNAME','.nojekyll'):
             errors.append(f'Unexpected public file: {relative}')
         text=path.read_text()

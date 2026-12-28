@@ -30,3 +30,15 @@ class SiteTests(unittest.TestCase):
             files=lambda root:{p.relative_to(root).as_posix():p.read_bytes() for p in Path(root).rglob('*') if p.is_file()}
             self.assertEqual(files(a),files(b))
             self.assertEqual(len(list(Path(a).rglob('*.html'))),8)
+
+    def test_only_reviewed_screenshots_can_ship(self):
+        from scripts.check_site import check_site
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / 'assets/claude-sync.png'
+            path.parent.mkdir()
+            path.write_bytes(Path('site/assets/claude-sync.png').read_bytes())
+            self.assertEqual(check_site(root, {'projects': []}), [])
+            path.write_bytes(path.read_bytes() + b'changed')
+            self.assertEqual(check_site(root, {'projects': []}),
+                             ['Unreviewed screenshot: assets/claude-sync.png'])
