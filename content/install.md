@@ -1,6 +1,6 @@
 ## Install in the Claude apps
 
-Open **Customize → Plugins → Add → Add marketplace → Add from GitHub**, then enter:
+In Claude Desktop 20.5529.0, open **Plugins → Add → Add marketplace → Add from a repository**. Enter the following repository, select it and click **Sync**.
 
 ```text
 swack-tools/ai-plugin-marketplace
@@ -69,7 +69,15 @@ codex plugin add aio-crw@swack-tools-community
 In Antigravity, extract the Antigravity ZIP from your channel's download page.
 Open the extracted folder in a terminal and run `agy plugin install .`
 Restart your client and ask it to use `crw_scrape` on `https://example.com`.
-Each successful nightly publishes a new version. Enable automatic updates in
+In Antigravity 2.43.1, open **Plugins → Installed** on **This computer** and search for `aio-crw`.
+Open a card to check its version. In a local conversation, expand **Worked for → Explored**.
+Check for `aio-crw_crw` on stable or `aio-crw-nightly_crw` on nightly and the title **Example Domain**.
+Use `agy plugin uninstall aio-crw` to remove stable or `agy plugin uninstall aio-crw-nightly` to remove nightly.
+
+Each successful nightly publishes a new version. The site rebuilds every six hours and can show an older download.
+Compare the version with [Releases](https://github.com/swack-tools/crw-build-aio-mcp/releases).
+The nightly installer with marketplace support checks for updates on the first MCP connection each day.
+Restart the app and check the installed version before testing again. Enable automatic updates in
 clients that support them or use the update commands below. For a direct
 installation, download the latest archive. Install it again.
 
