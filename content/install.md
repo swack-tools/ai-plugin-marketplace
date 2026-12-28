@@ -1,6 +1,6 @@
 ## Install in the Claude apps
 
-In Claude Desktop 20.5529.0, open **Plugins → Add → Add marketplace → Add from a repository**. Enter the following repository, select it and click **Sync**.
+In Claude Desktop 20.5529.0, open **Plugins → Add → Add marketplace → Add from a repository**. Enter the following repository, select it, and click **Sync**.
 
 ```text
 swack-tools/ai-plugin-marketplace

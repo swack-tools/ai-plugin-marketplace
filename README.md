@@ -10,7 +10,7 @@ examples, and available release downloads.
 ## Install the marketplace and plugins
 
 In Claude Desktop 20.5529.0, open **Plugins → Add → Add marketplace → Add from a repository**.
-Enter `swack-tools/ai-plugin-marketplace`, select the repository and click **Sync**.
+Enter `swack-tools/ai-plugin-marketplace`, select the repository, and click **Sync**.
 
 ![Check the repository before syncing](site/assets/claude-sync.png)
 
