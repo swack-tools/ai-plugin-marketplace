@@ -14,11 +14,13 @@ on-demand checking command, and shared writing skills.
 | Check edits while you work | Automatic pre-tool, post-tool, and Stop hooks |
 | Review selected files | `check-prose` skill and command |
 | Write or improve technical prose | `google-prose` skill |
+| Apply and verify Vale recommendations | `rewrite-prose` skill |
 | Revise a runbook procedure | `procedural-prose` skill |
 
-Claude Code exposes `/vale:check-prose`, `/vale:google-prose`, and
-`/vale:procedural-prose`. Codex accepts `$vale:check-prose`,
-`$vale:google-prose`, and `$vale:procedural-prose` skill mentions or the
+Claude Code exposes `/vale:check-prose`, `/vale:google-prose`,
+`/vale:rewrite-prose`, and `/vale:procedural-prose`. Codex accepts
+`$vale:check-prose`, `$vale:google-prose`, `$vale:rewrite-prose`, and
+`$vale:procedural-prose` skill mentions or the
 `/skills` picker. The repository also has a legacy `/prompts:vale` template for
 older Codex clients that support custom prompts. It isn't a current standalone
 command. Codex 0.158.0 uses the skill interfaces.
@@ -35,9 +37,12 @@ multiple sources, which can duplicate feedback.
 
 ## Automatic checks in your editing loop
 
-1. **Observe.** Before the first tool runs, record the workspace file state.
-2. **Check.** After tools finish, run Vale on files whose state changed.
-3. **Finish.** Before the agent stops, check files touched during the session.
+1. **Observe.** Record the initial workspace state before a potential edit.
+2. **Check.** Report new warnings and errors on edited lines once.
+3. **Finish.** Check outstanding edits. Stop gives advice by default.
+
+[Install source grammars](installation.html#source-grammars) to check comments.
+Use [settings](configuration.html#project-selection-policy) to opt into blocking.
 
 Shell scripts, patches, editors, and Model Context Protocol tools can all change local files. Vale
 observes the result without guessing what a shell command does.
