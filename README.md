@@ -22,7 +22,7 @@ In Codex, open **Plugins** and select **Swack Tools Community** after adding
 the catalog. In a fresh local chat, ask `aio-crw` (stable) or `aio-crw-nightly`
 (nightly) to use `crw_scrape` on `https://example.com`. Check the server name
 in the tool call and look for **Example Domain** in the response.
-See [Verify AIO CRW in Codex](content/install.md#verify-aio-crw-in-codex) for
+See [Verify the selected channel](content/install.md#verify-the-selected-channel) for
 the tested versions and commands.
 
 In Antigravity, install the archive directly and check **Plugins → Installed** on **This computer**.

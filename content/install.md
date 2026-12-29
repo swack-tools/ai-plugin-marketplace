@@ -41,7 +41,7 @@ codex plugin add agent-relay@swack-tools-community
 
 Restart or start a new Codex chat after installation. Codex Desktop and command-line tool use the same marketplace catalog.
 
-### Verify AIO CRW in Codex
+### Verify the selected channel
 
 Choose **AIO CRW** or **AIO CRW - Nightly** in **Swack Tools Community**.
 To install from the command line, run the command for your channel.
