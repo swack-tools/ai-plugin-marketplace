@@ -18,9 +18,9 @@
         }
       ],
       "evidence": "reviewed_illustration",
-      "reviewed_commit": "0cf1d30cae0b8087c9351894a313563f4b938e58",
+      "reviewed_commit": "e606ffd036d4636666fe2d5f0d4b9679dd5e824a",
       "source_digests": {
-        "plugins/vale/skills/check-prose/SKILL.md": "ee1b512c5e9cce91e4b3cf6fa3502fa17c1d9b891ae6d57d46bfebe5ad6e20cf"
+        "plugins/vale/skills/check-prose/SKILL.md": "a19736a29c77f87c07cef441712b0532fe4f22ff0fa2f2789e55c87ccf6663e7"
       }
     },
     {
@@ -41,7 +41,7 @@
         }
       ],
       "evidence": "reviewed_illustration",
-      "reviewed_commit": "0cf1d30cae0b8087c9351894a313563f4b938e58",
+      "reviewed_commit": "e606ffd036d4636666fe2d5f0d4b9679dd5e824a",
       "source_digests": {
         "plugins/vale/skills/google-prose/SKILL.md": "f17333db7d9e26a93cfe12e9c17a9140a2d13f8a5bd1f886bf049d5a4aa5b424"
       }
@@ -57,16 +57,16 @@
       "prerequisites": [
         "Install Vale in a client that supports the selected skill or hook. Provide the documented Python and Vale runtimes."
       ],
-      "expected_behavior": "Keep the condition before both steps: \u201cIf the backup succeeds: 1. Stop the service. 2. Install the update.\u201d Do not claim formal STE compliance.",
+      "expected_behavior": "Keep the condition before both steps: “If the backup succeeds: 1. Stop the service. 2. Install the update.” Do not claim formal STE compliance.",
       "sources": [
         {
           "path": "plugins/vale/skills/procedural-prose/SKILL.md"
         }
       ],
       "evidence": "reviewed_illustration",
-      "reviewed_commit": "0cf1d30cae0b8087c9351894a313563f4b938e58",
+      "reviewed_commit": "e606ffd036d4636666fe2d5f0d4b9679dd5e824a",
       "source_digests": {
-        "plugins/vale/skills/procedural-prose/SKILL.md": "8ed1494dfd3d0dbc80af1f37a659170af67d2f52f8e07afe840b244267216ddb"
+        "plugins/vale/skills/procedural-prose/SKILL.md": "f3723c0aca72985693c64a3c2dcf319c6777f7ee07a0ef8b40e781322f490416"
       }
     },
     {
@@ -75,21 +75,21 @@
         "hook:PreToolUse:0:0"
       ],
       "title": "Example trigger",
-      "input_or_trigger": "The first tool call reads `README.md` after the agent session starts.",
+      "input_or_trigger": "A shell tool starts before the first edit.",
       "platform": "Supported Claude or Codex client",
       "prerequisites": [
         "Install Vale in a client that supports the selected skill or hook. Provide the documented Python and Vale runtimes."
       ],
-      "expected_behavior": "Initialize the session file-state baseline if absent; return empty JSON on success. This event does not itself rewrite prose.",
+      "expected_behavior": "Record the initial workspace state once. Skip known read-only tools.",
       "sources": [
         {
           "path": "docs/behavior.md"
         }
       ],
       "evidence": "reviewed_illustration",
-      "reviewed_commit": "d1f79abab193e5d3944535a1eedd6302bccba1f1",
+      "reviewed_commit": "e606ffd036d4636666fe2d5f0d4b9679dd5e824a",
       "source_digests": {
-        "docs/behavior.md": "e4196c7dcc2d0bbbcfd2c5b60e2e85ce374b906779c470a14cfc52ec87b6b75f"
+        "docs/behavior.md": "a801147deaecaaa31c4f005fb6fa7e2adc248a26cdbeb77933617e61988efb09"
       }
     },
     {
@@ -98,21 +98,21 @@
         "hook:PostToolUse:0:0"
       ],
       "title": "Example trigger",
-      "input_or_trigger": "After a baseline exists, a tool edits `docs/setup.md` and introduces a configured style finding.",
+      "input_or_trigger": "A patch adds a style issue to a line in `docs/setup.md`.",
       "platform": "Supported Claude or Codex client",
       "prerequisites": [
         "Install Vale in a client that supports the selected skill or hook. Provide the documented Python and Vale runtimes."
       ],
-      "expected_behavior": "Check the changed eligible file and add findings to model context. Preserve the original tool result and exit status.",
+      "expected_behavior": "Report new findings on edited lines. Preserve the original tool result.",
       "sources": [
         {
           "path": "docs/behavior.md"
         }
       ],
       "evidence": "reviewed_illustration",
-      "reviewed_commit": "d1f79abab193e5d3944535a1eedd6302bccba1f1",
+      "reviewed_commit": "e606ffd036d4636666fe2d5f0d4b9679dd5e824a",
       "source_digests": {
-        "docs/behavior.md": "e4196c7dcc2d0bbbcfd2c5b60e2e85ce374b906779c470a14cfc52ec87b6b75f"
+        "docs/behavior.md": "a801147deaecaaa31c4f005fb6fa7e2adc248a26cdbeb77933617e61988efb09"
       }
     },
     {
@@ -121,21 +121,21 @@
         "hook:Stop:0:0"
       ],
       "title": "Example trigger",
-      "input_or_trigger": "The agent finishes its turn while findings remain in a file changed since the baseline.",
+      "input_or_trigger": "The turn ends after a check times out.",
       "platform": "Supported Claude or Codex client",
       "prerequisites": [
         "Install Vale in a client that supports the selected skill or hook. Provide the documented Python and Vale runtimes."
       ],
-      "expected_behavior": "Check touched files and request a correction pass. If `stop_hook_active` is already set, report remaining findings without another continuation.",
+      "expected_behavior": "Check outstanding changes. By default, give advice. In blocking mode, recheck new errors and request at most one correction pass per turn if errors remain.",
       "sources": [
         {
           "path": "docs/behavior.md"
         }
       ],
       "evidence": "reviewed_illustration",
-      "reviewed_commit": "d1f79abab193e5d3944535a1eedd6302bccba1f1",
+      "reviewed_commit": "e606ffd036d4636666fe2d5f0d4b9679dd5e824a",
       "source_digests": {
-        "docs/behavior.md": "e4196c7dcc2d0bbbcfd2c5b60e2e85ce374b906779c470a14cfc52ec87b6b75f"
+        "docs/behavior.md": "a801147deaecaaa31c4f005fb6fa7e2adc248a26cdbeb77933617e61988efb09"
       }
     }
   ],
