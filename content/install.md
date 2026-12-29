@@ -41,10 +41,34 @@ codex plugin add agent-relay@swack-tools-community
 
 Restart or start a new Codex chat after installation. Codex Desktop and command-line tool use the same marketplace catalog.
 
-To check AIO CRW, ask Codex to use `crw_scrape` from `aio-crw` to fetch
-`https://example.com`. Check the server and URL before approving the call.
-Look for **Example Domain**. To check AIO CRW - Nightly, repeat the test
-in a new chat with `aio-crw-nightly`.
+### Verify the selected channel
+
+Choose **AIO CRW** or **AIO CRW - Nightly** in **Swack Tools Community**.
+To install from the command line, run the command for your channel.
+
+```sh
+# Stable
+codex plugin add aio-crw@swack-tools-community
+
+# Nightly
+codex plugin add aio-crw-nightly@swack-tools-community
+```
+
+Start a new local chat for each channel. For stable, ask “Use only
+`crw_scrape` from `aio-crw` to fetch `https://example.com` with
+`renderJs` set to false. Report the page title, HTTP status, and server.”
+For nightly, replace `aio-crw` with `aio-crw-nightly`.
+
+If Codex asks for approval, check the server and URL first. Expand the tool
+call and check the server name. Both channels use `crw_scrape`, so the tool
+name alone can't tell you which channel ran.
+
+In ChatGPT Desktop (Codex 26.1218.102019) on macOS, both tests returned
+**Example Domain** with HTTP 200. Your installed versions may differ.
+
+- **AIO CRW** version `0.0.14` used `aio-crw`.
+- **AIO CRW - Nightly** version `0.0.0-nightly.20261229.52590434058.1`
+  used `aio-crw-nightly`.
 
 ## Antigravity installation
 
